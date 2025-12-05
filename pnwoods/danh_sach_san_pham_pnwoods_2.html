@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Danh sách sản phẩm PNWoods</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#00a651",
+            "background-light": "#f8fafc",
+            "background-dark": "#1e293b",
+          },
+          fontFamily: {
+            display: ["'Be Vietnam Pro'", "sans-serif"],
+          },
+          borderRadius: {
+            DEFAULT: "0.5rem",
+          },
+        },
+      },
+    };
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 16px;
+      height: 16px;
+      background-color: #00a651;
+      border-radius: 50%;
+      cursor: pointer;
+      margin-top: -6px;
+    }
+    input[type="range"]::-moz-range-thumb {
+      width: 16px;
+      height: 16px;
+      background-color: #00a651;
+      border-radius: 50%;
+      cursor: pointer;
+    }
+    .dark input[type="range"]::-webkit-slider-thumb {
+      background-color: #f8fafc;
+    }
+    .dark input[type="range"]::-moz-range-thumb {
+      background-color: #f8fafc;
+    }
+    input[type='checkbox']:checked {
+      background-color: #00a651;
+      border-color: #00a651;
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-700 dark:text-slate-300">
+<div class="min-h-screen">
+<header class="bg-primary text-white shadow-md sticky top-0 z-20">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-20">
+<div class="flex-shrink-0">
+<a class="text-3xl font-bold tracking-wider" href="#">PNWoods</a>
+</div>
+<nav class="hidden md:flex space-x-8 items-center">
+<a class="hover:text-slate-200 transition-colors" href="#">Trang chủ</a>
+<a class="font-semibold border-b-2 border-white pb-1" href="#">Sản phẩm</a>
+<a class="hover:text-slate-200 transition-colors" href="#">Về chúng tôi</a>
+<a class="hover:text-slate-200 transition-colors" href="#">Liên hệ</a>
+</nav>
+<div class="flex items-center space-x-4">
+<div class="relative hidden sm:block">
+<input class="bg-white bg-opacity-20 text-white placeholder-slate-200 rounded-full py-2 pl-4 pr-10 focus:outline-none focus:ring-2 focus:ring-white transition w-52" placeholder="Tìm sản phẩm..." type="text"/>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-white">search</span>
+</div>
+<a class="hover:text-slate-200 transition-colors" href="#">
+<span class="material-symbols-outlined text-3xl">person_outline</span>
+</a>
+<a class="relative hover:text-slate-200 transition-colors" href="#">
+<span class="material-symbols-outlined text-3xl">shopping_cart</span>
+<span class="absolute -top-1 -right-1 bg-white text-primary text-xs font-bold rounded-full h-5 w-5 flex items-center justify-center">3</span>
+</a>
+</div>
+</div>
+</div>
+</header>
+<main class="container mx-auto px-4 sm:px-6 lg:px-8 py-8">
+<div class="grid grid-cols-1 lg:grid-cols-4 gap-8">
+<aside class="lg:col-span-1">
+<div class="bg-white dark:bg-slate-800 p-6 rounded-lg shadow-sm sticky top-28">
+<h2 class="text-xl font-bold text-slate-900 dark:text-white mb-6">Lọc sản phẩm</h2>
+<div class="space-y-6">
+<div>
+<button class="flex justify-between items-center w-full text-left">
+<h3 class="font-semibold text-slate-800 dark:text-slate-200">Danh mục</h3>
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400">expand_less</span>
+</button>
+<div class="mt-4 space-y-3">
+<label class="flex items-center space-x-3 cursor-pointer">
+<input class="rounded border-slate-300 dark:border-slate-600 dark:bg-slate-700 focus:ring-primary text-primary" type="checkbox"/>
+<span class="text-slate-600 dark:text-slate-300">Ghế</span>
+</label>
+<label class="flex items-center space-x-3 cursor-pointer">
+<input class="rounded border-slate-300 dark:border-slate-600 dark:bg-slate-700 focus:ring-primary text-primary" type="checkbox"/>
+<span class="text-slate-600 dark:text-slate-300">Bàn</span>
+</label>
+<label class="flex items-center space-x-3 cursor-pointer">
+<input class="rounded border-slate-300 dark:border-slate-600 dark:bg-slate-700 focus:ring-primary text-primary" type="checkbox"/>
+<span class="text-slate-600 dark:text-slate-300">Tủ</span>
+</label>
+<label class="flex items-center space-x-3 cursor-pointer">
+<input class="rounded border-slate-300 dark:border-slate-600 dark:bg-slate-700 focus:ring-primary text-primary" type="checkbox"/>
+<span class="text-slate-600 dark:text-slate-300">Đồ decor</span>
+</label>
+</div>
+</div>
+<hr class="border-slate-200 dark:border-slate-700"/>
+<div>
+<button class="flex justify-between items-center w-full text-left">
+<h3 class="font-semibold text-slate-800 dark:text-slate-200">Giá</h3>
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400">expand_less</span>
+</button>
+<div class="mt-4">
+<div class="relative h-1 bg-slate-200 dark:bg-slate-600 rounded-full">
+<div class="absolute h-1 bg-primary rounded-full" style="left: 10%; width: 60%;"></div>
+<input class="absolute w-full h-1 opacity-0 cursor-pointer" max="10000000" min="0" type="range"/>
+<input class="absolute w-full h-1 opacity-0 cursor-pointer" max="10000000" min="0" type="range"/>
+</div>
+<div class="flex justify-between items-center mt-4">
+<input class="w-24 text-center text-sm p-1 rounded border-slate-300 dark:border-slate-600 bg-background-light dark:bg-slate-700 focus:ring-primary focus:border-primary" type="text" value="300,000đ"/>
+<span>-</span>
+<input class="w-24 text-center text-sm p-1 rounded border-slate-300 dark:border-slate-600 bg-background-light dark:bg-slate-700 focus:ring-primary focus:border-primary" type="text" value="7,000,000đ"/>
+</div>
+</div>
+</div>
+<hr class="border-slate-200 dark:border-slate-700"/>
+<div>
+<button class="flex justify-between items-center w-full text-left">
+<h3 class="font-semibold text-slate-800 dark:text-slate-200">Chất liệu</h3>
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400">expand_less</span>
+</button>
+<div class="mt-4 space-y-3">
+<label class="flex items-center space-x-3 cursor-pointer">
+<input class="rounded border-slate-300 dark:border-slate-600 dark:bg-slate-700 focus:ring-primary text-primary" type="checkbox"/>
+<span class="text-slate-600 dark:text-slate-300">Gỗ Sồi</span>
+</label>
+<label class="flex items-center space-x-3 cursor-pointer">
+<input class="rounded border-slate-300 dark:border-slate-600 dark:bg-slate-700 focus:ring-primary text-primary" type="checkbox"/>
+<span class="text-slate-600 dark:text-slate-300">Gỗ Thông</span>
+</label>
+<label class="flex items-center space-x-3 cursor-pointer">
+<input class="rounded border-slate-300 dark:border-slate-600 dark:bg-slate-700 focus:ring-primary text-primary" type="checkbox"/>
+<span class="text-slate-600 dark:text-slate-300">Gỗ Xoan Đào</span>
+</label>
+</div>
+</div>
+<hr class="border-slate-200 dark:border-slate-700"/>
+<div>
+<h3 class="font-semibold text-slate-800 dark:text-slate-200 mb-4">Tình trạng</h3>
+<div class="space-y-3">
+<label class="flex items-center space-x-3 cursor-pointer">
+<input class="rounded border-slate-300 dark:border-slate-600 dark:bg-slate-700 focus:ring-primary text-primary" type="checkbox"/>
+<span class="text-slate-600 dark:text-slate-300">Còn hàng</span>
+</label>
+<label class="flex items-center space-x-3 cursor-pointer">
+<input class="rounded border-slate-300 dark:border-slate-600 dark:bg-slate-700 focus:ring-primary text-primary" type="checkbox"/>
+<span class="text-slate-600 dark:text-slate-300">Hết hàng</span>
+</label>
+</div>
+</div>
+</div>
+<button class="mt-8 w-full bg-primary text-white font-semibold py-3 rounded-lg hover:bg-green-700 transition-colors">
+              Áp dụng
+            </button>
+</div>
+</aside>
+<div class="lg:col-span-3">
+<h1 class="text-3xl font-bold mb-6 text-slate-900 dark:text-white">Danh sách sản phẩm PNWoods</h1>
+<div class="flex flex-col sm:flex-row justify-between items-center mb-6 p-4 bg-white dark:bg-slate-800 rounded-lg shadow-sm">
+<div class="flex items-center space-x-4">
+<span class="text-slate-600 dark:text-slate-300">Sắp xếp theo:</span>
+<div class="relative">
+<select class="appearance-none bg-background-light dark:bg-slate-700 border border-slate-300 dark:border-slate-600 rounded-md py-2 pl-3 pr-10 focus:outline-none focus:ring-1 focus:ring-primary focus:border-primary">
+<option selected="">Mới nhất</option>
+<option>Giá tăng dần</option>
+<option>Giá giảm dần</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 pointer-events-none text-slate-500 dark:text-slate-400">expand_more</span>
+</div>
+</div>
+<div class="flex items-center space-x-2 mt-4 sm:mt-0">
+<button class="p-2 rounded-md bg-primary text-white">
+<span class="material-symbols-outlined">grid_view</span>
+</button>
+<button class="p-2 rounded-md bg-transparent text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-700">
+<span class="material-symbols-outlined">view_list</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6">
+<div class="bg-white dark:bg-slate-800 rounded-lg shadow-sm overflow-hidden group flex flex-col">
+<div class="relative">
+<img alt="Ghế ăn gỗ Sồi tự nhiên" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkm8qgqNPUU5Zb5760690ooqMRz3Ow8LA-fCEUUysvR_Sm1o0oSKGmP8aXzdzAWR9NQIlvW36dvwIL_-z6OJVBRcX54EzNHSYCT9gNsBsB1rSwP0fBNW9iER0q1mJWGmW-Y_WAShV6_whyn3lhl7aW4BWI5vVDXNwLR3HGIkEgmESPArD1XxXZmMjAWKY3CghfyHuD2cPuqgrQlGeuIp8TBxau-ukwCqpTf9a89VtMrQ4i6NWuXvsky7xPD-ln_I50LGKuaRJ1mXQ"/>
+<div class="absolute top-0 left-0 bg-primary text-white text-sm font-semibold px-3 py-1 m-3 rounded-full">3,200,000đ</div>
+</div>
+<div class="p-4 flex flex-col flex-grow">
+<h3 class="font-semibold text-lg text-slate-800 dark:text-white mb-1">Ghế ăn gỗ Sồi tự nhiên</h3>
+<div class="flex items-center text-yellow-400 mb-3">
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+</div>
+<div class="mt-auto">
+<button class="w-full border border-primary text-primary font-semibold py-2 rounded-lg hover:bg-primary hover:text-white transition-colors">
+                    Thêm vào giỏ
+                  </button>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-800 rounded-lg shadow-sm overflow-hidden group flex flex-col">
+<div class="relative">
+<img alt="Bàn ăn gỗ Sồi tự nhiên" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuByN1KBe9bf6g4OV0bsXqmbz19aENhz4IfZcRyb2XEmFc30iQ4JpSDEkVmDbuTII7DWp6aWzJjxrDsLh4PSqHmhizmd5dySsNrN972dJaMzAQAxTYyHzsGGXxaJciC156mK-d7xLtGrQ_Kw8FQ5PUNvCpLAxl6MLargxBj8RAlXFTSN0dmxDBNdpe0CYTVfpgfGL7vHJcTc-_uWPUfZiDmZV0IScaDNEfk_ZTD8wLh0NO7BnMQL7OWKYg1RzsRyVV56FW2ggQIjLI4"/>
+<div class="absolute top-0 left-0 bg-primary text-white text-sm font-semibold px-3 py-1 m-3 rounded-full">3,200,000đ</div>
+</div>
+<div class="p-4 flex flex-col flex-grow">
+<h3 class="font-semibold text-lg text-slate-800 dark:text-white mb-1">Bàn ăn gỗ Sồi tự nhiên</h3>
+<div class="flex items-center text-yellow-400 mb-3">
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star_half</span>
+</div>
+<div class="mt-auto">
+<button class="w-full border border-primary text-primary font-semibold py-2 rounded-lg hover:bg-primary hover:text-white transition-colors">
+                    Thêm vào giỏ
+                  </button>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-800 rounded-lg shadow-sm overflow-hidden group flex flex-col">
+<div class="relative">
+<img alt="Kệ sách gỗ Sồi tự nhiên" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDq56uxRSM3cYZJjAUSFaI_tv80MetYUcWhvb60CcNc9qzX0d1W5KRYOx23-zv4aJ2Fs2zIhSa2JyFTEV-a_faxu0EWa3_mX6AwO7lNXjkDUgBLTWZueXUnhSezv1-ILpWIkjAOmFtWEqyeF03yOiLh96Nt9bktMi7sDIc7inVUnmq0nxlIBwantUvFEhHdO6wCoUxFQ0NJER_rF1k1W9aGDt1OwUTX8-QzBvIt7DkmxgEtN0yrbPDO8QyRlehDl1UlxSSs_ENSdQY"/>
+<div class="absolute top-0 left-0 bg-primary text-white text-sm font-semibold px-3 py-1 m-3 rounded-full">2,300,000đ</div>
+</div>
+<div class="p-4 flex flex-col flex-grow">
+<h3 class="font-semibold text-lg text-slate-800 dark:text-white mb-1">Kệ sách gỗ Sồi tự nhiên</h3>
+<div class="flex items-center text-yellow-400 mb-3">
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+</div>
+<div class="mt-auto">
+<button class="w-full border border-primary text-primary font-semibold py-2 rounded-lg hover:bg-primary hover:text-white transition-colors">
+                    Thêm vào giỏ
+                  </button>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-800 rounded-lg shadow-sm overflow-hidden group flex flex-col">
+<div class="relative">
+<img alt="Bàn làm việc gỗ Thông" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAallwknR_hPLWsJyBubTEJ7PqaGPZ1-eEbHgMza5GGzDAqaedRKh7EM7C8GFpJAc5ePEgocoHy_lzxIh8q1hG0Rl8E82Y0qXMOqyz63VFRtT9ad_qiLKAIBi3hfltr4TFSqVWuNNjMfxW4ca6uNCm6mjTXfy4tp0N5nPiez8e3PhssJPD4Ls3IEhoKYNunIThScgcbVxEGj-KqJs4XDAxHBND0xeni3X2ZgGw75dBvRzvcXcfauc4VZLCODz8nlk3ruUbWwqecczY"/>
+<div class="absolute top-0 left-0 bg-primary text-white text-sm font-semibold px-3 py-1 m-3 rounded-full">1,900,000đ</div>
+</div>
+<div class="p-4 flex flex-col flex-grow">
+<h3 class="font-semibold text-lg text-slate-800 dark:text-white mb-1">Bàn làm việc gỗ Thông</h3>
+<div class="flex items-center text-yellow-400 mb-3">
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-slate-300 dark:text-slate-500 text-base">star</span>
+</div>
+<div class="mt-auto">
+<button class="w-full border border-primary text-primary font-semibold py-2 rounded-lg hover:bg-primary hover:text-white transition-colors">
+                    Thêm vào giỏ
+                  </button>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-800 rounded-lg shadow-sm overflow-hidden group flex flex-col">
+<div class="relative">
+<img alt="Ghế tựa gỗ Sồi tự nhiên" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjdhUjhTneL4kSVBwQ3DrXUXcWLITfPUUwGjmbOAqYI80wh15r6reHnLBIbzNq4NXo1Xxkbgu3VdVXijuFrBjtaJ_Toh-3yKlNv3FoKIvWcqWOphVNAPQkqVFg-WJZYFzsTlSjTklAMe1bkrZyRzhpoz1-t7XGDkRBpEzQv4RvKBCyuj9AZJMjyRr9OmwB2_m79BL8BdtSg_XUJmPOl4R1Q95UPodq0KNq0HPJoHSejqdCRieeq6hHI5klqa4wPbX_2wX5IwuFTow"/>
+<div class="absolute top-0 left-0 bg-primary text-white text-sm font-semibold px-3 py-1 m-3 rounded-full">1,800,000đ</div>
+</div>
+<div class="p-4 flex flex-col flex-grow">
+<h3 class="font-semibold text-lg text-slate-800 dark:text-white mb-1">Ghế tựa gỗ Sồi tự nhiên</h3>
+<div class="flex items-center text-yellow-400 mb-3">
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star_half</span>
+</div>
+<div class="mt-auto">
+<button class="w-full border border-primary text-primary font-semibold py-2 rounded-lg hover:bg-primary hover:text-white transition-colors">
+                    Thêm vào giỏ
+                  </button>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-800 rounded-lg shadow-sm overflow-hidden group flex flex-col">
+<div class="relative">
+<img alt="Ghế ăn gỗ óc chó" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfV-Bsq17WeFUgV43fdpOys06HLFAGV_2wbecFTQZfQght_bembuoN-oY3be-4usWo8gjE9YyT0zOztwacE_XrdIzjRC9O4BMeKZ-XpdhI1DJQDkSHclkCOVLaRmKnWXe7ad2C8Nf79iDe7_61D75YE0IqRrap9g86hHZ7GjlIbVuQADb4c6AoGHtb0uWwqMp-YxYFrCU0CFnTS6VntDHFzg2WCndTEmS-We03xAGlTjLCHdDmjDf5zZTidCQIbNj4NOWYavjLZ9k"/>
+<div class="absolute top-0 left-0 bg-primary text-white text-sm font-semibold px-3 py-1 m-3 rounded-full">1,300,000đ</div>
+</div>
+<div class="p-4 flex flex-col flex-grow">
+<h3 class="font-semibold text-lg text-slate-800 dark:text-white mb-1">Ghế ăn gỗ óc chó</h3>
+<div class="flex items-center text-yellow-400 mb-3">
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+</div>
+<div class="mt-auto">
+<button class="w-full border border-primary text-primary font-semibold py-2 rounded-lg hover:bg-primary hover:text-white transition-colors">
+                    Thêm vào giỏ
+                  </button>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-8 flex justify-center">
+<nav class="flex items-center space-x-2">
+<a class="px-3 py-2 rounded-md text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700" href="#">
+<span class="material-symbols-outlined text-lg">chevron_left</span>
+</a>
+<a class="px-4 py-2 rounded-md text-white bg-primary font-semibold" href="#">1</a>
+<a class="px-4 py-2 rounded-md text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700" href="#">2</a>
+<a class="px-4 py-2 rounded-md text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700" href="#">3</a>
+<span class="px-4 py-2 text-slate-600 dark:text-slate-300">...</span>
+<a class="px-4 py-2 rounded-md text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700" href="#">10</a>
+<a class="px-3 py-2 rounded-md text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700" href="#">
+<span class="material-symbols-outlined text-lg">chevron_right</span>
+</a>
+</nav>
+</div>
+</div>
+</div>
+</main>
+<div class="fixed bottom-6 right-6">
+<button class="bg-primary text-white w-16 h-16 rounded-full flex items-center justify-center shadow-lg hover:bg-green-700 transition-all">
+<span class="material-symbols-outlined text-4xl">chat</span>
+</button>
+</div>
+</div>
+
+</body></html>

@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Trang chủ PNWoods</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#00a651",
+            "background-light": "#ffffff",
+            "background-dark": "#111827",
+            "text-light": "#374151",
+            "text-dark": "#d1d5db",
+            "card-light": "#ffffff",
+            "card-dark": "#1f2937",
+            "border-light": "#e5e7eb",
+            "border-dark": "#374151",
+          },
+          fontFamily: {
+            display: ["Montserrat", "sans-serif"],
+          },
+          borderRadius: {
+            DEFAULT: "0.5rem",
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark">
+<div class="container mx-auto px-6 py-4">
+<header class="flex justify-between items-center py-4 border-b border-border-light dark:border-border-dark">
+<div class="flex items-center">
+<h1 class="text-3xl font-bold text-primary">PNWoods</h1>
+</div>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="text-primary font-semibold border-b-2 border-primary pb-1" href="#">Home</a>
+<a class="hover:text-primary transition-colors" href="#">Shop</a>
+<a class="hover:text-primary transition-colors" href="#">About</a>
+<a class="hover:text-primary transition-colors" href="#">Contact</a>
+</nav>
+<div class="flex items-center space-x-4">
+<button class="hover:text-primary transition-colors">
+<span class="material-icons-outlined">search</span>
+</button>
+<button class="hover:text-primary transition-colors">
+<span class="material-icons-outlined">person_outline</span>
+</button>
+<button class="relative hover:text-primary transition-colors">
+<span class="material-icons-outlined">shopping_cart</span>
+<span class="absolute -top-2 -right-2 bg-primary text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">0</span>
+</button>
+</div>
+</header>
+<main class="mt-8">
+<section class="relative rounded-lg overflow-hidden">
+<img alt="A serene forest with sunlight filtering through the trees, highlighting a variety of wooden textures and natural elements." class="w-full h-[500px] object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1a-B47Xx-EQekrY7olNQJVjheANOyu3MMWHEySOTw8H04Pg4rHQMCV8uq80KXl-CI8np0TUcqKsQk2sOBMP9pyYr2zOpR_qD-EDyNn-kqtViIIrkkvtP4BUXBjvrSkc15m1i6NL_5ujUo3iGHN3Y9Bnm39LIwWhcJpb70K4GutCgJW7th83kA-V64t2fBwTn_0LraUaK5kPQCheocgMiuAxPyCraJw7bSL9eHbuYRwr0RSyQ77qS37Fqr2aog6206Kstev6elz5A"/>
+<div class="absolute inset-0 bg-black bg-opacity-30 flex items-center">
+<div class="w-full md:w-1/2 lg:w-2/5 p-8 md:p-12">
+<div class="bg-primary/80 backdrop-blur-sm p-8 rounded-lg">
+<h2 class="text-4xl lg:text-5xl font-bold text-white leading-tight">Handcrafted Wood Furniture for Your Home.</h2>
+<p class="mt-4 text-white">Discover the PNWoods Collection.</p>
+<button class="mt-6 bg-orange-500 text-white font-semibold py-3 px-6 rounded-lg shadow-md hover:bg-orange-600 transition-all transform hover:scale-105">Shop Now</button>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16">
+<h3 class="text-3xl font-bold text-center mb-8 text-gray-800 dark:text-gray-200">Browse Categories</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="text-center group">
+<div class="relative rounded-lg overflow-hidden border-4 border-primary p-2">
+<img alt="A modern living room with a comfortable sofa and wooden coffee table." class="rounded-md w-full h-64 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjKV5Fj5ucqkxp81AAMG_OppH5cgBAE_yLGoFO8NBBmgVV2pMOBo78CVZfdgueWOOM1408mYMHWlbv23SDM0GuTHDqSijDCfzHMZGDKxHE2GE9BEc43RoX1WdH2XC8v90OT6htOyLnWFyHRv1GbGrCwXDynnWxo1bJiXaI5fwOlzahTl-uTKKFD85LhDcNWZ0z--b4G7p7vqi7nvb_zLZzizmDJk7UvRlud3tBxQKIYIcQALZ_RALGSBHJL2cUmkVc3bW3R5R4Hrw"/>
+</div>
+<h4 class="text-xl font-semibold mt-4 text-gray-800 dark:text-gray-200">Living Room</h4>
+<a class="mt-2 inline-flex items-center text-primary font-medium group-hover:underline" href="#">
+              Explore <span class="material-icons-outlined text-base ml-1">arrow_forward</span>
+</a>
+</div>
+<div class="text-center group">
+<div class="relative rounded-lg overflow-hidden border-4 border-primary p-2">
+<img alt="A wooden dining table set in a bright and airy dining room." class="rounded-md w-full h-64 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXFCspMb0yo_U4M_0lM08nuqKXdYDSi4D8GC0aDU02OG5khf_Zktgee2A6djoLjjJHLzYLb9aInXuuc4joY8lnQlFXEFKwnS4zeDLxqrzOMEUltD4aeH8xDmLHONQp76gJIXfVbrtvOrWvFX8l-OxPmNeuJ9JTrfECktfp76SqTOQxZVLI_4DxEBsOljnPH0m9gJwmHuTMyGc1oh5tOHUUyZnjM03nZyxGZfMLJEtE6ZxZcw8SLywCXMGChlOyhsltI-mkuL98xFQ"/>
+</div>
+<h4 class="text-xl font-semibold mt-4 text-gray-800 dark:text-gray-200">Dining Room</h4>
+<a class="mt-2 inline-flex items-center text-primary font-medium group-hover:underline" href="#">
+              Explore <span class="material-icons-outlined text-base ml-1">arrow_forward</span>
+</a>
+</div>
+<div class="text-center group">
+<div class="relative rounded-lg overflow-hidden border-4 border-primary p-2">
+<img alt="A cozy bedroom with a wooden bed frame and nightstands." class="rounded-md w-full h-64 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFNoIQo9mYUfXlhTgAct2vFs-vrjFgv3Gs7vxafBwyn1OMHfAb3DuE5g6vcOiTA-S3ku3D8f0VlRjc6Bv9VJVT5-4x7iKrJhxTY_bFyqJaGt2GVRFhTz9wtY8LaPmBcSz3JffZx4vCgQ0gYGLIown1xEewMfYYP9_jhUEqzhIThvo8pqrQElLNXEpqu-Z068n2Xz4F_MDnfHMbHxvMHjTZh04cTD3XsmxIi8VzOdkitHDip0j6S-cUFDe9SO6ePm15f4EI5lQ0T50"/>
+</div>
+<h4 class="text-xl font-semibold mt-4 text-gray-800 dark:text-gray-200">Bedroom</h4>
+<a class="mt-2 inline-flex items-center text-primary font-medium group-hover:underline" href="#">
+              Explore <span class="material-icons-outlined text-base ml-1">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<section class="py-16 bg-gray-50 dark:bg-gray-900 rounded-lg">
+<div class="container mx-auto px-6">
+<div class="flex justify-between items-center mb-8">
+<h3 class="text-3xl font-bold text-gray-800 dark:text-gray-200">Best-Selling Products</h3>
+<button class="flex items-center text-primary font-semibold hover:underline">
+            View All
+            <span class="material-icons-outlined ml-1">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="bg-card-light dark:bg-card-dark rounded-lg shadow-md overflow-hidden border border-border-light dark:border-border-dark flex flex-col group transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+<div class="relative">
+<img alt="Handcrafted Wooden Chair" class="w-full h-56 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeqPkYZ37oWhI_RkMp_qwhaLGxS2MqIOZUg4mkZq2JEZuyvmHEAmPBFNl_VQrFDPvJSIpbgExN_XqFPKh6SuAJ3h4tIRqOM_efmR47OXSebhelEx6LZbu5JWz-M-yCQMXK7lLT_gqHL4GKznBO9avz63hwbt8A09ZsgCK5MedSPapi7YQJ2EOztGv4WjA6RRuyrqKARCh6YCU_zMK1NkXo7ZiTjX_8mMKFqAwQv5lnyrz73l5r10GyksfS5uWsg5iu55XmFyglbI0"/>
+<span class="absolute top-3 left-3 bg-primary text-white text-xs font-bold px-3 py-1 rounded-full">BEST SELLER</span>
+</div>
+<div class="p-4 flex flex-col flex-grow">
+<h5 class="text-lg font-semibold text-gray-800 dark:text-gray-200 group-hover:text-primary transition-colors">Handcrafted Wooden Chair</h5>
+<p class="text-gray-500 dark:text-gray-400 mt-1 text-lg font-bold">$180.00</p>
+<div class="mt-4 flex-grow"></div>
+<button class="w-full bg-primary text-white py-2 px-4 rounded-lg font-semibold hover:bg-green-700 transition-colors opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 duration-300">Add to Cart</button>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-lg shadow-md overflow-hidden border border-border-light dark:border-border-dark flex flex-col group transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+<div class="relative">
+<img alt="Minimalist Wooden Desk" class="w-full h-56 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjiHDYrG5U6kwtN8vb8_MGPzivGfRIWnsPQ69HXdLUzXe1sU9nmexw6RN-6-LmLcAF7vljNbDp1SVJhBqPrh_cYesdBJcsXReduRHw5fTTR3sEjsyZTmU280uHe2Bg2yoN9KRaZwS6agxNYKTPf-lQveyZtm_82oYNAcNEXgLhMiFLnlSFhQczD0W_mmVQiiezhCYYIcJ76LL4Yisa7GMqZahX2I8hvGYS6o05HhKQqoolijBW-1Uu1R3n6MkArsv9TODpmt8otF4"/>
+<span class="absolute top-3 left-3 bg-primary text-white text-xs font-bold px-3 py-1 rounded-full">BEST SELLER</span>
+</div>
+<div class="p-4 flex flex-col flex-grow">
+<h5 class="text-lg font-semibold text-gray-800 dark:text-gray-200 group-hover:text-primary transition-colors">Minimalist Wooden Desk</h5>
+<p class="text-gray-500 dark:text-gray-400 mt-1 text-lg font-bold">$250.00</p>
+<div class="mt-4 flex-grow"></div>
+<button class="w-full bg-primary text-white py-2 px-4 rounded-lg font-semibold hover:bg-green-700 transition-colors opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 duration-300">Add to Cart</button>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-lg shadow-md overflow-hidden border border-border-light dark:border-border-dark flex flex-col group transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+<div class="relative">
+<img alt="Rustic Oak Shelf" class="w-full h-56 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZ-hKlXdeQfdK8BX-PkorDY8KlPzzZlpkcCtNjYHJxRZbHdTilggydS04XrJR72tOlR5d1EtjfNBP8Ihm2rsODH89B3O7X3v8oMF5NsR_ceo3cLzftruaoDHC2tSr1XrUR5yfKfSRDkEJVDXmsygQ8Wf2H4_WvVpDcMlsJJ7DU9ljQC23IInKQhcBzBPeaodqcAU8e9_Zy6FJtyR366aNHkaTEos5EFrJh_XDTlwr-obIGlrShNOpv2DkbT9MoFoxoMDOSf1R28xQ"/>
+<span class="absolute top-3 left-3 bg-primary text-white text-xs font-bold px-3 py-1 rounded-full">BEST SELLER</span>
+</div>
+<div class="p-4 flex flex-col flex-grow">
+<h5 class="text-lg font-semibold text-gray-800 dark:text-gray-200 group-hover:text-primary transition-colors">Rustic Oak Shelf</h5>
+<p class="text-gray-500 dark:text-gray-400 mt-1 text-lg font-bold">$95.00</p>
+<div class="mt-4 flex-grow"></div>
+<button class="w-full bg-primary text-white py-2 px-4 rounded-lg font-semibold hover:bg-green-700 transition-colors opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 duration-300">Add to Cart</button>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-lg shadow-md overflow-hidden border border-border-light dark:border-border-dark flex flex-col group transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+<div class="relative">
+<img alt="Modern Walnut Side Table" class="w-full h-56 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrafvEnp-ik-DlIoQKxQcMy6GXZgy8_oFGTd_ncK24dqEsuHYDTXNfPMaa9nLnnR8_Sc4ls10g1zJi5DQJiP4mIWA5u-yz5Y5il8flVxm4GaETXLqJd8QC3iQsTUnN5pBOKWMCDIM0RoHbtDa5CXmDbT4g3pNq7fO57KNWg7C6fyqM6nuJBwyrH9oqpP65aNzwaQALkIgdLk-CQ25dCxA6pR6KnA0DYhuSVOu1cKWW6Ni873_aOjYKqL3iS9zBbMYTzw786Z088zA"/>
+<span class="absolute top-3 left-3 bg-primary text-white text-xs font-bold px-3 py-1 rounded-full">BEST SELLER</span>
+</div>
+<div class="p-4 flex flex-col flex-grow">
+<h5 class="text-lg font-semibold text-gray-800 dark:text-gray-200 group-hover:text-primary transition-colors">Modern Walnut Side Table</h5>
+<p class="text-gray-500 dark:text-gray-400 mt-1 text-lg font-bold">$110.00</p>
+<div class="mt-4 flex-grow"></div>
+<button class="w-full bg-primary text-white py-2 px-4 rounded-lg font-semibold hover:bg-green-700 transition-colors opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 duration-300">Add to Cart</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16">
+<h3 class="text-3xl font-bold text-center mb-8 text-gray-800 dark:text-gray-200">Featured Products</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="bg-card-light dark:bg-card-dark rounded-lg shadow-md overflow-hidden border border-border-light dark:border-border-dark flex flex-col">
+<img alt="Oak Coffee Table" class="w-full h-56 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCd4tWzPmpO4wY3WSdLyjRI5Yw72t4BAqHmZPyn5KiEs1wOVC_wREO95SReK_bx8kQBUzqyR5I_Nhz1X2hbYbfaMtQ7VyYdgwdujKNod1xpdig77Ooa9JPLQJbxR-TPsciIwJbpxyWTM9yrdhms30zEny34yJYpyEkYxR5nUguG3L2yO2SpTBcWQbhUxxcZkUHeGVsljmp-Ce2Yso3Y5cNJqGUQoJnsLne2U2eQRgFkNQYfO8yNutyOJPHEBTIYFKfwK2W4EiJKe40"/>
+<div class="p-4 flex flex-col flex-grow">
+<h5 class="text-lg font-semibold text-gray-800 dark:text-gray-200">Oak Coffee Table</h5>
+<p class="text-gray-500 dark:text-gray-400 mt-1">$125.00</p>
+<div class="mt-4 flex-grow"></div>
+<button class="w-full bg-primary text-white py-2 px-4 rounded-lg font-semibold hover:bg-green-700 transition-colors">Add to Cart</button>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-lg shadow-md overflow-hidden border border-border-light dark:border-border-dark flex flex-col">
+<img alt="Teak Dining Set" class="w-full h-56 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCksnQ2uJHB56gL9zypnUkKcWE-0VMFpdWeft4EObS9O4ipzt298oOjvYv-23ZCgzB53cWJpUxqUMISlEED4sn23118qrwBnBN42JbrbjcHK2lpphHelBFravzY-AjiuuFfOxBtVjLNAULugKdulW_c7IN_XrJISxcmN8yug8UIdEL0vGaItkzrRSuweO68DWnVpc8nJz4_t8tVE08EUOn4IbyGmGGjXuQHr8t052Q92p_yncBXT32F51rtxcrAALHf0iOH5JxC9q4"/>
+<div class="p-4 flex flex-col flex-grow">
+<h5 class="text-lg font-semibold text-gray-800 dark:text-gray-200">Teak Dining Set</h5>
+<p class="text-gray-500 dark:text-gray-400 mt-1">$135.00</p>
+<div class="mt-4 flex-grow"></div>
+<button class="w-full bg-primary text-white py-2 px-4 rounded-lg font-semibold hover:bg-green-700 transition-colors">Add to Cart</button>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-lg shadow-md overflow-hidden border border-border-light dark:border-border-dark flex flex-col">
+<img alt="Walnut Bed Frame" class="w-full h-56 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAq8Ndamk0pqocGT68jWLEsRc-SfrLNdAY7wqtJBtwi-j_4DXkKxo4ZkKVuXJygs79CJJ24ba_GlYPm08zRJwqQiJuxdS9SjmJsCE8efdb4VhxkMJCEz8wt2u8CS_lWSCMyUqGv5qPqOGiFvbERdkwk0TZ9Sj8dyUW5dYGBdVWHQFpTQobyqz3FUxjNbXkUFryEH5qhETymzwA1qNllXANat3SZnqWfwe1QbjXQd4AEwzHOCeOj3SbwlLXLPsls0avGZiP4qEm-cBE"/>
+<div class="p-4 flex flex-col flex-grow">
+<h5 class="text-lg font-semibold text-gray-800 dark:text-gray-200">Walnut Bed Frame</h5>
+<p class="text-gray-500 dark:text-gray-400 mt-1">$135.00</p>
+<div class="mt-4 flex-grow"></div>
+<button class="w-full bg-primary text-white py-2 px-4 rounded-lg font-semibold hover:bg-green-700 transition-colors">Add to Cart</button>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-lg shadow-md overflow-hidden border border-border-light dark:border-border-dark flex flex-col">
+<img alt="Acacia Bookshelf" class="w-full h-56 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZ_RMTBCX1NKAm4UPqhZCq_8NnVZ1DvfBEyQZE0AXEbjzZKD5T8qaVQH2o6IDW-sBcUgqKEkXWKGLPH3za82tcn11xvGAfzhg70SOjOmTloYjBXUvTScHJ_45V_ayn6lTEG8wEr7g8K0z42olA0u2LonhB_FW3cii1hT_aEoVfvPu-cWJK-xXxAbpFZ8XWk6mLimpmCJYZ82vXoij331yMihZHpDRRMQz4jJ2tAviZ28jSzLP3NBX6ky0-4dypAgvb55M6upt2khI"/>
+<div class="p-4 flex flex-col flex-grow">
+<h5 class="text-lg font-semibold text-gray-800 dark:text-gray-200">Acacia Bookshelf</h5>
+<p class="text-gray-500 dark:text-gray-400 mt-1">$75.00</p>
+<div class="mt-4 flex-grow"></div>
+<button class="w-full bg-primary text-white py-2 px-4 rounded-lg font-semibold hover:bg-green-700 transition-colors">Add to Cart</button>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16 bg-gray-50 dark:bg-gray-900 rounded-lg">
+<div class="container mx-auto px-6">
+<h3 class="text-3xl font-bold text-center mb-12 text-gray-800 dark:text-gray-200">What Our Customers Say</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-card-light dark:bg-card-dark rounded-lg shadow-md p-8 border-l-4 border-primary">
+<span class="text-5xl text-primary font-serif absolute -mt-12 -ml-12 opacity-20">“</span>
+<p class="text-gray-600 dark:text-gray-300 italic mb-6">"The quality of the furniture from PNWoods is outstanding. The craftsmanship is evident in every piece. My new dining table is a work of art and the centerpiece of my home."</p>
+<div class="flex items-center">
+<img alt="Profile picture of Sarah L." class="w-12 h-12 rounded-full object-cover mr-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAV9DMi_4KPVUPz1UV2uo_gtH_nZwXc6RP5sVx_YbLA-Ols69EZnz5gulDp-HjYKXW1RG3SWV1LdHnfEanRxLBoAbYHNfdRlrB3Tbyu_Hx-dRtaM0juyp8obwTj2e4Y1n1gTcd2eCE26dGrjTcl5OXnD0frl6wSImZMRVJoYE6IVrmCEtJISyUyU2rMJ6c0Kt8GtCDbG6rsdLY-jc0v27XoLTrVIe_DYLB3Y4RfWhZta8Ml-TeG4e-C8N1KNxk-Uesj7vS4DtV1HJc"/>
+<div>
+<p class="font-bold text-gray-800 dark:text-gray-200">Sarah L.</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Verified Buyer</p>
+</div>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-lg shadow-md p-8 border-l-4 border-primary">
+<span class="text-5xl text-primary font-serif absolute -mt-12 -ml-12 opacity-20">“</span>
+<p class="text-gray-600 dark:text-gray-300 italic mb-6">"I was looking for a minimalist desk that was both functional and beautiful, and I found it at PNWoods. The assembly was straightforward, and the customer service was excellent."</p>
+<div class="flex items-center">
+<img alt="Profile picture of Michael B." class="w-12 h-12 rounded-full object-cover mr-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpMkO9e0eV8Pe4wYbhwMxxlkr-EBYGbt-asHRU5skiG4-CaYVRwKASb4NbhLTVC8h7w39UGmIJIcuhdVXkqCOPfuUK8TfC3P29Wco5MFZZCk7B2SX6bUnxmoaq3-e93F1JZGq9sjz_1pgCbNPqbHv8ewIHeohAgJDkM1gorW9d4vV7wS_o6p1e3-xvzVBlZh6d5zeYdX5j9x_OoC5A6f56_FTyhLzTh4A7FE9pbdbUSVPpxXwKGvW4uXI_hxJ2il-6UEvyT5RcjFc"/>
+<div>
+<p class="font-bold text-gray-800 dark:text-gray-200">Michael B.</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Verified Buyer</p>
+</div>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-lg shadow-md p-8 border-l-4 border-primary">
+<span class="text-5xl text-primary font-serif absolute -mt-12 -ml-12 opacity-20">“</span>
+<p class="text-gray-600 dark:text-gray-300 italic mb-6">"From browsing the website to the delivery of our new bed frame, the entire experience was seamless. We love the natural wood finish and solid construction. Highly recommended!"</p>
+<div class="flex items-center">
+<img alt="Profile picture of Emily &amp; Tom" class="w-12 h-12 rounded-full object-cover mr-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDp0uvKrp57RPTVG-uEglEHrNhStVL7189ALbGClbMIdQfiUBU51rRFmaun06JYxDrDrnD1b6SsC6A-TxOsUpGIb6fZSSHr-XJyDZvtnlwaRkpYiqxRxcLtAg__H_hiqyCGqobQ8AVOBD6nrkOrcOMPG42rD2ZTMc6HvkYRipNAr5UAVuQ9g4ErxzmbbYisIMrbjx9sU8EarEGR4C2edCgDQzu9wNPVc0WnzKmB2syuiP4CeuaBPk4Ifg7aciEqmuoMPwev4Hyn4A8"/>
+<div>
+<p class="font-bold text-gray-800 dark:text-gray-200">Emily &amp; Tom</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Verified Buyers</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="mt-16">
+<div class="bg-primary text-white rounded-t-lg">
+<div class="container mx-auto px-6 py-12">
+<div class="flex flex-col md:flex-row justify-between items-center text-center md:text-left">
+<div class="mb-6 md:mb-0 md:w-1/2 lg:w-2/5">
+<h3 class="text-3xl font-bold">Join Our Newsletter</h3>
+<p class="mt-2 text-green-100">Sign up to receive updates, special offers, and more from PNWoods.</p>
+</div>
+<div class="w-full md:w-1/2 lg:w-2/5">
+<form class="flex items-center">
+<input class="w-full py-3 px-4 rounded-l-lg border-0 text-gray-800 placeholder-gray-500 focus:ring-2 focus:ring-inset focus:ring-green-700" placeholder="Enter your email" type="email"/>
+<button class="bg-orange-500 text-white font-semibold py-3 px-6 rounded-r-lg hover:bg-orange-600 transition-colors flex-shrink-0" type="submit">Subscribe</button>
+</form>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-gray-100 dark:bg-gray-800 py-12 rounded-b-lg">
+<div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-8">
+<div>
+<h2 class="text-2xl font-bold text-primary">PNWoods</h2>
+<p class="text-gray-500 dark:text-gray-400 mt-2 text-sm">Quality handcrafted wooden furniture.</p>
+</div>
+<div>
+<h5 class="font-semibold text-gray-800 dark:text-gray-200 mb-4">Links</h5>
+<ul class="space-y-2 text-gray-600 dark:text-gray-300">
+<li><a class="hover:text-primary transition-colors" href="#">FAQs</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Shipping &amp; Returns</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-semibold text-gray-800 dark:text-gray-200 mb-4">Contact</h5>
+<ul class="space-y-2 text-gray-600 dark:text-gray-300">
+<li><a class="hover:text-primary transition-colors" href="mailto:email@pnwoods.com">email@pnwoods.com</a></li>
+<li><a class="hover:text-primary transition-colors" href="tel:+1234567890">+1 (234) 567-890</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-semibold text-gray-800 dark:text-gray-200 mb-4">Follow Us</h5>
+<div class="flex space-x-4">
+<a class="text-gray-500 hover:text-primary transition-colors" href="#"><img alt="Instagram icon" class="h-6 w-6 dark:invert" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDjh8fWXDqIicFI9PXzDck50t0szFqibRlM5D_AUyQzUjJNtHIH8iaO8wbkBf-OU0wVlDibWnQ-P7TcbeN-y0JFBSCrIE4aPT7rCUYWkGVPETbs2F_wRG5iX7TfUFs4JT0yIXAz_8tvhzANpBj-oyrLIAOjOiimq8gO-ip509jsc01IgwPKOk_UzyT44Wx14DGNtQEWpoM_Fdbe-eIXRSXxOV1otLC71oEbji7PCSS9YyNGcnON2U6Aaaoip5vxO2K7ckdo4dmpv8"/></a>
+<a class="text-gray-500 hover:text-primary transition-colors" href="#"><img alt="Facebook icon" class="h-6 w-6 dark:invert" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmu_rA6rqOvY-cJ1UI6r1FJ6nNVjVuT4p6fVWO68wNk-qxXsJvi39SDrfpXRAqHlBKIPvuWQfvaDLS05UkzvcaICa6tGVXAnw9RAmDye3myPhIy2cGdsMFvCf0BR7GKIypnT784zZK-c8zBH0jPFYvXCyyIpihZhpIK0PKDLm89DDfH9XLmaA182Pb-9ZqSSKVB-Rn9lo8cRqXoKpTzd1vjJloJNAr4pbTYmW2wWg9nqzSy8pEID_yPJelo6OUranxYqR2UNhWvOM"/></a>
+<a class="text-gray-500 hover:text-primary transition-colors" href="#"><img alt="Youtube icon" class="h-6 w-6 dark:invert" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJg6fuUyFuFoU23uadlNXN7Ed4sEdgLE_odo7G8cXJE8bmS0Y7tN3XsVHWWZN3ajj9HSqW-kVOQYqlKgQYbY2pLsbBlFexXKkBfGrY7LxW6D5ktOps9lO_Wym-b-czwX3-O1NfkPtVzy-lMBEHB8sc7G-dCo0ASjQMS_oYKAJgYmtB61wvq3Hd8W9rAwFe2mbZ6I8mZ79rOOtJXKjvpNaUuR0x_pJp0GiuoC86xd69MQUdeTMxlkoM9YsWNpUZ9I0jgF3vCGV0zUY"/></a>
+</div>
+</div>
+</div>
+<div class="container mx-auto px-6 mt-8 pt-6 border-t border-border-light dark:border-border-dark text-center text-gray-500 dark:text-gray-400 text-sm">
+<p>© 2024 PNWoods. All Rights Reserved.</p>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

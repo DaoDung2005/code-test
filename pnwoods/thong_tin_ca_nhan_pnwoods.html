@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Thông tin cá nhân PNWoods</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#00a851",
+              "background-light": "#f5f8f7",
+              "background-dark": "#0f2319",
+            },
+            fontFamily: {
+              "display": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-[#101814] dark:text-gray-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="w-full bg-white dark:bg-[#0f2319] border-b border-solid border-[#f0f5f2] dark:border-gray-700">
+<div class="container mx-auto px-4">
+<div class="flex items-center justify-between whitespace-nowrap py-3">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-4 text-primary">
+<div class="size-8">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 45.8096C19.6865 45.8096 15.4698 44.5305 11.8832 42.134C8.29667 39.7376 5.50128 36.3314 3.85056 32.3462C2.19985 28.361 1.76794 23.9758 2.60947 19.7452C3.451 15.5145 5.52816 11.6284 8.57829 8.5783C11.6284 5.52817 15.5145 3.45101 19.7452 2.60948C23.9758 1.76795 28.361 2.19986 32.3462 3.85057C36.3314 5.50129 39.7376 8.29668 42.134 11.8833C44.5305 15.4698 45.8096 19.6865 45.8096 24L24 24L24 45.8096Z"></path>
+</svg>
+</div>
+<h2 class="text-[#101814] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">PNWoods</h2>
+</div>
+<label class="hidden md:flex flex-col min-w-40 !h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-[#5e8d75] dark:text-gray-400 flex border-none bg-[#f0f5f2] dark:bg-gray-800 items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#101814] dark:text-white focus:outline-0 focus:ring-0 border-none bg-[#f0f5f2] dark:bg-gray-800 focus:border-none h-full placeholder:text-[#5e8d75] dark:placeholder:text-gray-400 px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal" placeholder="Search" value=""/>
+</div>
+</label>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<div class="hidden lg:flex items-center gap-9">
+<a class="text-[#101814] dark:text-gray-300 dark:hover:text-white text-sm font-medium leading-normal hover:text-primary" href="#">Home</a>
+<a class="text-[#101814] dark:text-gray-300 dark:hover:text-white text-sm font-medium leading-normal hover:text-primary" href="#">Shop</a>
+<a class="text-[#101814] dark:text-gray-300 dark:hover:text-white text-sm font-medium leading-normal hover:text-primary" href="#">About Us</a>
+<a class="text-[#101814] dark:text-gray-300 dark:hover:text-white text-sm font-medium leading-normal hover:text-primary" href="#">Contact</a>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-[#f0f5f2] dark:bg-gray-800 text-[#101814] dark:text-gray-300 dark:hover:text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-[#f0f5f2] dark:bg-gray-800 text-[#101814] dark:text-gray-300 dark:hover:text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<span class="material-symbols-outlined">shopping_cart</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuASBT4omAr7_cxLWsQkCz-itfzJ0-cU7ncMFAGGTCyLLLnrXPzqACc_EUUnRuqwaDHnhj5dyW6pLWauipu7gjlUvyEYXPfgGQQXqNz5SuWr5io2UnrpHCNW_7AOP5ayhtq3D4EpUkKYeou2uLGm619oyTVKFNBi7o3WOe1eTZ6HsR6BxBf0U83kf1Hq44y-zUv5BCbkb_JUQjS3ncaMecPxTM0A_MPfBkzTI9zB4k6JY5bt3Q04nyjno4tHZEjfIdBrYz0hN5-Cuws");'></div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<main class="layout-container flex h-full grow flex-col">
+<div class="container mx-auto px-4 py-8 md:py-12">
+<div class="layout-content-container flex flex-col">
+<!-- Breadcrumbs -->
+<div class="flex flex-wrap gap-2 pb-4">
+<a class="text-[#5e8d75] dark:text-gray-400 text-sm font-medium leading-normal hover:text-primary" href="#">Home</a>
+<span class="text-[#5e8d75] dark:text-gray-400 text-sm font-medium leading-normal">/</span>
+<a class="text-[#5e8d75] dark:text-gray-400 text-sm font-medium leading-normal hover:text-primary" href="#">My Account</a>
+<span class="text-[#5e8d75] dark:text-gray-400 text-sm font-medium leading-normal">/</span>
+<span class="text-[#101814] dark:text-white text-sm font-medium leading-normal">Personal Information</span>
+</div>
+<!-- Page Content -->
+<div class="flex flex-col lg:flex-row gap-8 lg:gap-12">
+<!-- Left Sidebar Navigation -->
+<aside class="w-full lg:w-1/4">
+<div class="bg-white dark:bg-[#0f2319] p-6 rounded-lg border border-gray-200 dark:border-gray-700">
+<h3 class="text-lg font-bold text-[#101814] dark:text-white mb-4">My Account</h3>
+<nav class="flex flex-col space-y-1">
+<a class="px-3 py-2 text-sm font-medium rounded-md text-[#5e8d75] dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-800" href="#">Account Overview</a>
+<a class="px-3 py-2 text-sm font-bold rounded-md text-white bg-primary" href="#">Personal Information</a>
+<a class="px-3 py-2 text-sm font-medium rounded-md text-[#5e8d75] dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-800" href="#">My Orders</a>
+<a class="px-3 py-2 text-sm font-medium rounded-md text-[#5e8d75] dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-800" href="#">My Addresses</a>
+<a class="px-3 py-2 text-sm font-medium rounded-md text-[#5e8d75] dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-800" href="#">Logout</a>
+</nav>
+</div>
+</aside>
+<!-- Right Content Area -->
+<div class="w-full lg:w-3/4">
+<div class="bg-white dark:bg-[#0f2319] p-6 md:p-8 rounded-lg border border-gray-200 dark:border-gray-700">
+<!-- PageHeading -->
+<div class="flex flex-wrap justify-between gap-3 pb-6 border-b border-gray-200 dark:border-gray-700">
+<p class="text-[#101814] dark:text-white text-3xl font-black leading-tight tracking-[-0.033em] min-w-72">Thông tin cá nhân</p>
+</div>
+<form class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-6">
+<!-- Full Name Field -->
+<div class="md:col-span-2">
+<label class="flex flex-col">
+<p class="text-[#101814] dark:text-gray-300 text-sm font-medium leading-normal pb-2">Họ và tên</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#101814] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#dae7e0] dark:border-gray-600 bg-white dark:bg-gray-800 focus:border-primary dark:focus:border-primary h-12 placeholder:text-[#5e8d75] px-4 text-base font-normal leading-normal" value="John Doe"/>
+</label>
+</div>
+<!-- Email Field -->
+<div class="md:col-span-2">
+<label class="flex flex-col">
+<p class="text-[#101814] dark:text-gray-300 text-sm font-medium leading-normal pb-2">Email</p>
+<div class="relative">
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-gray-500 dark:text-gray-400 focus:outline-0 focus:ring-0 border border-[#dae7e0] dark:border-gray-600 bg-gray-100 dark:bg-gray-900 h-12 placeholder:text-[#5e8d75] p-3 pl-4 text-base font-normal leading-normal" disabled="" value="johndoe@example.com"/>
+<a class="absolute right-4 top-1/2 -translate-y-1/2 text-primary text-sm font-bold hover:underline" href="#">Change</a>
+</div>
+</label>
+</div>
+<!-- Phone Number Field -->
+<div>
+<label class="flex flex-col">
+<p class="text-[#101814] dark:text-gray-300 text-sm font-medium leading-normal pb-2">Số điện thoại</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#101814] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#dae7e0] dark:border-gray-600 bg-white dark:bg-gray-800 focus:border-primary dark:focus:border-primary h-12 placeholder:text-[#5e8d75] px-4 text-base font-normal leading-normal" value="0987 654 321"/>
+</label>
+</div>
+<!-- Date of Birth Field -->
+<div>
+<label class="flex flex-col">
+<p class="text-[#101814] dark:text-gray-300 text-sm font-medium leading-normal pb-2">Ngày sinh</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#101814] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#dae7e0] dark:border-gray-600 bg-white dark:bg-gray-800 focus:border-primary dark:focus:border-primary h-12 placeholder:text-[#5e8d75] px-4 text-base font-normal leading-normal" type="date" value="1990-05-15"/>
+</label>
+</div>
+<!-- Action Buttons -->
+<div class="md:col-span-2 flex justify-end items-center gap-4 pt-6 mt-4 border-t border-gray-200 dark:border-gray-700">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-11 bg-transparent text-[#5e8d75] dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-800 gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-6">Hủy</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-11 bg-primary text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-6 hover:bg-primary/90 disabled:opacity-50" disabled="">Lưu thay đổi</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

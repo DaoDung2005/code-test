@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Danh sách bài viết PNWoods</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#00a851",
+              "background-light": "#f5f8f7",
+              "background-dark": "#0f2319",
+            },
+            fontFamily: {
+              "display": ["Work Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden text-gray-800 dark:text-gray-200">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200/80 dark:border-gray-700/80 px-4 sm:px-8 md:px-16 lg:px-24 xl:px-40 py-3 bg-white dark:bg-background-dark/50 backdrop-blur-sm sticky top-0 z-10">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-2 text-primary">
+<div class="size-6">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 45.8096C19.6865 45.8096 15.4698 44.5305 11.8832 42.134C8.29667 39.7376 5.50128 36.3314 3.85056 32.3462C2.19985 28.361 1.76794 23.9758 2.60947 19.7452C3.451 15.5145 5.52816 11.6284 8.57829 8.5783C11.6284 5.52817 15.5145 3.45101 19.7452 2.60948C23.9758 1.76795 28.361 2.19986 32.3462 3.85057C36.3314 5.50129 39.7376 8.29668 42.134 11.8833C44.5305 15.4698 45.8096 19.6865 45.8096 24L24 24L24 45.8096Z"></path>
+</svg>
+</div>
+<h2 class="text-gray-900 dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">PNWoods</h2>
+</div>
+</div>
+<div class="hidden lg:flex flex-1 justify-center items-center gap-8">
+<nav class="flex items-center gap-6">
+<a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal" href="#">Shop</a>
+<a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal" href="#">About</a>
+<a class="text-primary dark:text-primary text-sm font-bold leading-normal" href="#">Blog</a>
+<a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal" href="#">Contact</a>
+</nav>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-transparent text-gray-700 dark:text-gray-300 hover:bg-primary/10 dark:hover:bg-primary/20 gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<span class="material-symbols-outlined text-xl">search</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-transparent text-gray-700 dark:text-gray-300 hover:bg-primary/10 dark:hover:bg-primary/20 gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<span class="material-symbols-outlined text-xl">shopping_cart</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-transparent text-gray-700 dark:text-gray-300 hover:bg-primary/10 dark:hover:bg-primary/20 gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<span class="material-symbols-outlined text-xl">account_circle</span>
+</button>
+</div>
+</header>
+<main class="px-4 sm:px-8 md:px-16 lg:px-24 xl:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col max-w-7xl flex-1">
+<div class="flex flex-wrap gap-2 px-4 py-6">
+<a class="text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal" href="#">Home</a>
+<span class="text-gray-500 dark:text-gray-400 text-sm font-medium leading-normal">/</span>
+<span class="text-gray-900 dark:text-white text-sm font-medium leading-normal">Blog</span>
+</div>
+<div class="flex flex-wrap justify-between gap-3 p-4">
+<h1 class="text-gray-900 dark:text-white text-4xl lg:text-5xl font-black leading-tight tracking-[-0.033em] min-w-72">Articles &amp; Insights</h1>
+</div>
+<div class="flex flex-col sm:flex-row gap-4 p-4 border-b border-gray-200/80 dark:border-gray-700/80">
+<div class="flex flex-1 gap-2 overflow-x-auto pb-2 -mb-2">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-primary/10 dark:bg-primary/20 text-primary dark:text-primary px-4">
+<p class="text-sm font-semibold leading-normal">All</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-transparent text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-white/10 px-4">
+<p class="text-sm font-medium leading-normal">Product Guides</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-transparent text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-white/10 px-4">
+<p class="text-sm font-medium leading-normal">Industry News</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-transparent text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-white/10 px-4">
+<p class="text-sm font-medium leading-normal">DIY Projects</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-transparent text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-white/10 px-4">
+<p class="text-sm font-medium leading-normal">Company Updates</p>
+</button>
+</div>
+<div class="flex items-center">
+<button class="flex h-10 w-full sm:w-auto shrink-0 items-center justify-center gap-x-2 rounded-lg bg-gray-100 dark:bg-white/10 hover:bg-gray-200 dark:hover:bg-white/20 px-4">
+<p class="text-gray-700 dark:text-gray-200 text-sm font-medium leading-normal">Sort by: Most Recent</p>
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-400 text-base">expand_more</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 p-4">
+<div class="flex flex-col gap-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Sunlight filtering through a dense forest canopy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXZU1M_ZfMnYNyaDTECLi_hKbI-0BzOeJy9DvK_fSU4bL6QbJiqX6XqVZpqqc_fT1xBPd1QM7PSTK0WSIOgA2Z-LWx71rBYsp-QGOxHNoCHjFj_lNL5qxtXIuVNP-v4fy29494n6rE0b4OGh-4rHUAHHYXe2U2ISiwrY3UxRlzFkNkydzR72_FXYR6GJy3-Z4J0wsuUQaDJtr7Nq20sXn630b4a_l3-RMW6ShsCKX8duAt4p0Nr8aJ2QZ6c2yjhlcC-1xXp7n_Yfc"/>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-gray-900 dark:text-white text-lg font-bold leading-snug group-hover:text-primary">Sustainable Forestry Practices</p>
+<p class="text-gray-600 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">An in-depth look at how we source our materials responsibly to ensure a healthy planet for future generations...</p>
+<p class="text-gray-500 dark:text-gray-500 text-xs font-normal leading-normal pt-1">October 26, 2023</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Various types of wood planks stacked together." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsh9AwvZyRuV65JJ_ajEakqRF-UcjzR7EvSW0Eb3sROIkJZz_S2YGy4I9D3A9LcYFas36chg-GTyTKHM7vjfsOm7-9OhGUy1IBN78KAyYO5_8lE-DsBjOWMScDIMqo1Tq7XOLc_LbQ8M9nsNEVdHxucOaiQkDm2qcXLv41AX5dgwN3Fc-0ccTxhdnkeNEKgB7MGP7YcdAmJUAzV-iwxb_EUUbSv7h8Qc0Tjo5oXHKu1p5RBFI2a2Idy7g_2C6aYRgEoYRyIQISz2E"/>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-gray-900 dark:text-white text-lg font-bold leading-snug group-hover:text-primary">Choosing the Right Wood for Your Project</p>
+<p class="text-gray-600 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">Our comprehensive guide to different wood types and their best uses for furniture, flooring, and more...</p>
+<p class="text-gray-500 dark:text-gray-500 text-xs font-normal leading-normal pt-1">October 19, 2023</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="A modern living room with a wooden bookshelf." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAg0qdavX-uKPKHNyy3zBV1uY-JMxmpFv5gpzYyj4YbAtg8cV_OIXpEUPma7919PsARxEVTDUlG5kLvrNzuOeiE2e0mIrCRH01_6susOwt60B8P3aiarOxbynGCKc98jNH9g3fkdsgpT7SrSB516gLgcY4Ae_CQfE3bnb9_bgYp_PQXHuzBTST6dLTHxFEHLdG8yjXLWxAaNw0hYHLYRSiY5qoP-b4RRu-qAg28Y8e0tBc--q-q754yg3xSQxE6yvP_61us2cHRJAc"/>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-gray-900 dark:text-white text-lg font-bold leading-snug group-hover:text-primary">DIY Bookshelf: A Weekend Project</p>
+<p class="text-gray-600 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">Follow our step-by-step instructions to build your own custom bookshelf and add a personal touch to your home...</p>
+<p class="text-gray-500 dark:text-gray-500 text-xs font-normal leading-normal pt-1">October 12, 2023</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Close-up texture of weathered, reclaimed wood planks." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_qRdq2Xjl7t2U_5k5mJDOQyFbsxWrzdgDn8lQxmIOpV4KHd4NNbVXSoMB2UXzYhtJ5KwT1Cyrymqor1EYrFi-1DX5rLy4k8Fc95Gz_xioYG36h2Ktdg5KupNZur4VNz63SNs_NnG-ZfUpw1yVktSX7G5IsckG0sl8MvNnFNCtVAxqWLr_3ZbFXcXrPAIXpCkNKzllZIaSv4wD56QCoJNqk_Zrzgr0PDnHDjTtjqkUOroXdVBOG5kw6GCSveLCHF5zoQDJtXYUc90"/>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-gray-900 dark:text-white text-lg font-bold leading-snug group-hover:text-primary">The Beauty of Reclaimed Wood</p>
+<p class="text-gray-600 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">Discover the unique character, history, and environmental benefits behind reclaimed timber for your next project...</p>
+<p class="text-gray-500 dark:text-gray-500 text-xs font-normal leading-normal pt-1">October 5, 2023</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="A craftsman sanding a piece of wood in a workshop." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBelvrebixbW265XBLTtpiL73AoTSokMbTQeZU6hScaHvldwL6S9J9s0sO2uSMEetwSAesUz1X4f4FW_Bp5JmiDK3x8qGPxDag3WUFRNlaoUQm8Q8CV87Cbno1xhYTEZ0u0MxRoHSxF73D9AVTSM8T_SQ6-fNFdCrdYth_z6T7d7htnnnGxwSvjC3I04BU7oDDRZ6b5SIHAUvt6hz0ZbC9OYm6eiCS5o--unuSbIhzIxU95g4OhLnm1JAXrVK4cgASo3B51q-hqRU4"/>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-gray-900 dark:text-white text-lg font-bold leading-snug group-hover:text-primary">A Look Inside Our Workshop</p>
+<p class="text-gray-600 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">Meet the artisans and see the passion and craftsmanship that goes into every piece of PNWoods furniture...</p>
+<p class="text-gray-500 dark:text-gray-500 text-xs font-normal leading-normal pt-1">September 28, 2023</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="A person polishing a wooden dining table." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDp6xYSVGVPkaGXQpI7slr_dqy6Uy7tXHNT_jBBXsLfiB9BN0s5cVfs0WbSaogGz5GZgI-Dv-vERIic0HWw4kjnfvjX6q_plzfs-fa2m0Y28Bvq63NviupGbYCSUhmMLjkV77UNvt38B7B2yYqChGEeYCZ3FJr5HN391t3aHsoCKUNGhnTuHpciBfKSeES8NL03sMh2a5DJihidXQAA9nFn8sZ4EklF5kUPB-AkabdMq_nVyM_Niq9xLbCDZVv3nutu_vyU8IxQ65I"/>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-gray-900 dark:text-white text-lg font-bold leading-snug group-hover:text-primary">Caring for Your Wooden Furniture</p>
+<p class="text-gray-600 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">Learn the best techniques to clean, polish, and protect your PNWoods furniture to keep it looking beautiful for years to come...</p>
+<p class="text-gray-500 dark:text-gray-500 text-xs font-normal leading-normal pt-1">September 21, 2023</p>
+</div>
+</div>
+</div>
+<div class="flex justify-center p-4 mt-8">
+<nav class="flex items-center gap-2">
+<button class="flex items-center justify-center size-10 rounded-lg text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-white/10">
+<span class="material-symbols-outlined text-xl">chevron_left</span>
+</button>
+<button class="flex items-center justify-center size-10 rounded-lg text-sm font-bold bg-primary/10 dark:bg-primary/20 text-primary dark:text-primary">1</button>
+<button class="flex items-center justify-center size-10 rounded-lg text-sm font-medium text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-white/10">2</button>
+<button class="flex items-center justify-center size-10 rounded-lg text-sm font-medium text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-white/10">3</button>
+<span class="text-gray-500 dark:text-gray-400">...</span>
+<button class="flex items-center justify-center size-10 rounded-lg text-sm font-medium text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-white/10">10</button>
+<button class="flex items-center justify-center size-10 rounded-lg text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-white/10">
+<span class="material-symbols-outlined text-xl">chevron_right</span>
+</button>
+</nav>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lịch sử đơn hàng PNWoods</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#00a651",
+            "background-light": "#f5f8f7",
+            "background-dark": "#0f2319",
+          },
+          fontFamily: {
+            "display": ["Manrope", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+    }
+  </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 dark:border-gray-800 px-10 py-3 bg-white dark:bg-background-dark">
+<div class="flex items-center gap-4 text-primary">
+<div class="size-6">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 45.8096C19.6865 45.8096 15.4698 44.5305 11.8832 42.134C8.29667 39.7376 5.50128 36.3314 3.85056 32.3462C2.19985 28.361 1.76794 23.9758 2.60947 19.7452C3.451 15.5145 5.52816 11.6284 8.57829 8.5783C11.6284 5.52817 15.5145 3.45101 19.7452 2.60948C23.9758 1.76795 28.361 2.19986 32.3462 3.85057C36.3314 5.50129 39.7376 8.29668 42.134 11.8833C44.5305 15.4698 45.8096 19.6865 45.8096 24L24 24L24 45.8096Z"></path>
+</svg>
+</div>
+<h2 class="text-gray-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">PNWoods</h2>
+</div>
+<nav class="flex flex-1 justify-center gap-8">
+<div class="flex items-center gap-9">
+<a class="text-gray-800 dark:text-gray-300 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal" href="#">Home</a>
+<a class="text-gray-800 dark:text-gray-300 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal" href="#">Products</a>
+<a class="text-gray-800 dark:text-gray-300 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal" href="#">About Us</a>
+<a class="text-gray-800 dark:text-gray-300 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal" href="#">Contact</a>
+</div>
+</nav>
+<div class="flex items-center gap-4">
+<div class="flex gap-2">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 w-10 bg-gray-100 dark:bg-gray-800 text-gray-800 dark:text-gray-300 hover:bg-primary/20 dark:hover:bg-primary/20 hover:text-primary dark:hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl">shopping_cart</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 w-10 bg-gray-100 dark:bg-gray-800 text-gray-800 dark:text-gray-300 hover:bg-primary/20 dark:hover:bg-primary/20 hover:text-primary dark:hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAEZoTIKGlFN4MnRFoMy3ylIK9JQg-_XJHzAWENA0BPkzGKkcVf3bg2kt3nOb1Z8y18Kf0TLatmIBvx2JhaLkcbb4o7mQkMmAnDcf9X-_Syeq8T1i2mOSVXSpgz2wn9T_cjTSOlDIsuTDH3BDlbLYfvefaiZaDE6f8YL78ZK6i8GfBMZZ8mm95MfdACZC23KlRgCqQsyiaKw2CemmWQBz8b2MkoQke9t-FH3tqbdLGnYtIhhL1BiPoMvdMmSUBiCL0pDCpMatPRYuo");'></div>
+</div>
+</header>
+<main class="flex-1 w-full max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col lg:flex-row gap-8">
+<!-- SideNavBar -->
+<aside class="w-full lg:w-64 flex-shrink-0">
+<div class="flex flex-col gap-4 bg-white dark:bg-background-dark p-4 rounded-lg border border-gray-200 dark:border-gray-800">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12" data-alt="User avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCztyOZSmg_VheKnQlWwGMQsBjjA-a9c93rr39Q28KkvDGeEug0qRvHtnzeYNN3eS166VDUZOutXhM2j_Ny2aqOl_kPSYmPnbkI6l8rK4HhR-dpeR9qS-G0dQnrqNq2KUzS5K5eXs2FQi4RF7UQyie2Va00g57QnR0dUl801n4Nh9N_6QpEywfInZ239Di2KdcYpEnH4kUXsSgCAXZl-0hpKl1zSHqkPZgEsjENO_KwHVmp_FmN_FIQANHqySL5SyetJgWqoQ7V6d4");'></div>
+<div class="flex flex-col">
+<h1 class="text-gray-900 dark:text-white text-base font-semibold leading-normal">Nguyễn Văn A</h1>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">nva@email.com</p>
+</div>
+</div>
+<hr class="border-gray-200 dark:border-gray-800"/>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-600 dark:text-gray-300 hover:bg-primary/10 dark:hover:bg-primary/20 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-xl">person</span>
+<p class="text-sm font-medium leading-normal">Thông tin tài khoản</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/10 dark:bg-primary/20 text-primary dark:text-primary" href="#">
+<span class="material-symbols-outlined text-xl font-bold" style="font-variation-settings: 'FILL' 1, 'wght' 500;">inventory_2</span>
+<p class="text-sm font-semibold leading-normal">Lịch sử đơn hàng</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-600 dark:text-gray-300 hover:bg-primary/10 dark:hover:bg-primary/20 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-xl">home_pin</span>
+<p class="text-sm font-medium leading-normal">Sổ địa chỉ</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-600 dark:text-gray-300 hover:bg-primary/10 dark:hover:bg-primary/20 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-xl">logout</span>
+<p class="text-sm font-medium leading-normal">Đăng xuất</p>
+</a>
+</nav>
+</div>
+</aside>
+<!-- Main Content -->
+<div class="flex-1">
+<!-- Breadcrumbs -->
+<div class="flex flex-wrap gap-2 mb-4">
+<a class="text-primary hover:underline text-sm font-medium leading-normal" href="#">Tài khoản</a>
+<span class="text-gray-500 dark:text-gray-400 text-sm font-medium leading-normal">/</span>
+<span class="text-gray-800 dark:text-white text-sm font-medium leading-normal">Lịch sử đơn hàng</span>
+</div>
+<!-- PageHeading -->
+<div class="flex flex-wrap justify-between items-center gap-4 mb-6">
+<p class="text-gray-900 dark:text-white text-3xl font-bold leading-tight tracking-tight">Lịch sử đơn hàng</p>
+</div>
+<!-- SearchBar -->
+<div class="mb-6">
+<label class="flex flex-col w-full">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-12">
+<div class="text-gray-500 dark:text-gray-400 flex bg-white dark:bg-gray-800 items-center justify-center pl-4 rounded-l-lg border border-gray-200 dark:border-gray-700 border-r-0">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-gray-800 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 bg-white dark:bg-gray-800 h-full placeholder:text-gray-400 dark:placeholder:text-gray-500 px-4 rounded-l-none border border-gray-200 dark:border-gray-700 border-l-0 text-sm font-normal leading-normal" placeholder="Tìm kiếm theo mã đơn hàng hoặc tên sản phẩm" value=""/>
+</div>
+</label>
+</div>
+<!-- Order History Table -->
+<div class="bg-white dark:bg-background-dark rounded-lg border border-gray-200 dark:border-gray-800 overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-sm text-left text-gray-600 dark:text-gray-300">
+<thead class="text-xs text-gray-700 dark:text-gray-400 uppercase bg-gray-50 dark:bg-gray-800">
+<tr>
+<th class="px-6 py-3 font-semibold" scope="col">Mã đơn hàng</th>
+<th class="px-6 py-3 font-semibold" scope="col">Ngày đặt</th>
+<th class="px-6 py-3 font-semibold" scope="col">Tổng tiền</th>
+<th class="px-6 py-3 font-semibold" scope="col">Trạng thái</th>
+<th class="px-6 py-3 font-semibold" scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr class="bg-white dark:bg-background-dark border-b dark:border-gray-800 hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors">
+<td class="px-6 py-4 font-medium text-gray-900 dark:text-white whitespace-nowrap">#PNW12035</td>
+<td class="px-6 py-4">15/05/2024</td>
+<td class="px-6 py-4 font-semibold">1,250,000đ</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-300">Đã giao</span>
+</td>
+<td class="px-6 py-4 text-right">
+<a class="font-medium text-primary hover:underline" href="#">Xem chi tiết</a>
+</td>
+</tr>
+<tr class="bg-white dark:bg-background-dark border-b dark:border-gray-800 hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors">
+<td class="px-6 py-4 font-medium text-gray-900 dark:text-white whitespace-nowrap">#PNW11987</td>
+<td class="px-6 py-4">02/04/2024</td>
+<td class="px-6 py-4 font-semibold">890,000đ</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-300">Đã giao</span>
+</td>
+<td class="px-6 py-4 text-right">
+<a class="font-medium text-primary hover:underline" href="#">Xem chi tiết</a>
+</td>
+</tr>
+<tr class="bg-white dark:bg-background-dark border-b dark:border-gray-800 hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors">
+<td class="px-6 py-4 font-medium text-gray-900 dark:text-white whitespace-nowrap">#PNW11542</td>
+<td class="px-6 py-4">21/02/2024</td>
+<td class="px-6 py-4 font-semibold">2,100,000đ</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-red-100 text-red-800 dark:bg-red-900 dark:text-red-300">Đã hủy</span>
+</td>
+<td class="px-6 py-4 text-right">
+<a class="font-medium text-primary hover:underline" href="#">Xem chi tiết</a>
+</td>
+</tr>
+<tr class="bg-white dark:bg-background-dark hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors">
+<td class="px-6 py-4 font-medium text-gray-900 dark:text-white whitespace-nowrap">#PNW10888</td>
+<td class="px-6 py-4">10/01/2024</td>
+<td class="px-6 py-4 font-semibold">550,000đ</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-300">Đã giao</span>
+</td>
+<td class="px-6 py-4 text-right">
+<a class="font-medium text-primary hover:underline" href="#">Xem chi tiết</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination -->
+<nav aria-label="Table navigation" class="flex items-center justify-between p-4">
+<span class="text-sm font-normal text-gray-500 dark:text-gray-400">Showing <span class="font-semibold text-gray-900 dark:text-white">1-4</span> of <span class="font-semibold text-gray-900 dark:text-white">12</span></span>
+<ul class="inline-flex items-center -space-x-px">
+<li>
+<a class="flex items-center justify-center h-8 w-8 ml-0 leading-tight text-gray-500 bg-white dark:bg-background-dark border border-gray-300 dark:border-gray-700 rounded-l-lg hover:bg-gray-100 dark:hover:bg-gray-800 hover:text-gray-700 dark:hover:text-white" href="#">
+<span class="material-symbols-outlined text-base">chevron_left</span>
+</a>
+</li>
+<li>
+<a class="flex items-center justify-center h-8 w-8 leading-tight text-white bg-primary border border-primary hover:bg-primary/90" href="#">1</a>
+</li>
+<li>
+<a class="flex items-center justify-center h-8 w-8 leading-tight text-gray-500 bg-white dark:bg-background-dark border border-gray-300 dark:border-gray-700 hover:bg-gray-100 dark:hover:bg-gray-800 hover:text-gray-700 dark:hover:text-white" href="#">2</a>
+</li>
+<li>
+<a class="flex items-center justify-center h-8 w-8 leading-tight text-gray-500 bg-white dark:bg-background-dark border border-gray-300 dark:border-gray-700 hover:bg-gray-100 dark:hover:bg-gray-800 hover:text-gray-700 dark:hover:text-white" href="#">3</a>
+</li>
+<li>
+<a class="flex items-center justify-center h-8 w-8 leading-tight text-gray-500 bg-white dark:bg-background-dark border border-gray-300 dark:border-gray-700 rounded-r-lg hover:bg-gray-100 dark:hover:bg-gray-800 hover:text-gray-700 dark:hover:text-white" href="#">
+<span class="material-symbols-outlined text-base">chevron_right</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

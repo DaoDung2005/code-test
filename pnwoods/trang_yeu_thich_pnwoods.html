@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Trang yêu thích PNWoods</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#00a851",
+            "background-light": "#f5f8f7",
+            "background-dark": "#0f2319",
+          },
+          fontFamily: {
+            "display": ["Work Sans", "Noto Sans", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-4 sm:px-8 md:px-20 lg:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#f0f5f2] dark:border-b-background-dark px-4 md:px-10 py-3">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-4 text-[#101814] dark:text-white">
+<div class="size-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 45.8096C19.6865 45.8096 15.4698 44.5305 11.8832 42.134C8.29667 39.7376 5.50128 36.3314 3.85056 32.3462C2.19985 28.361 1.76794 23.9758 2.60947 19.7452C3.451 15.5145 5.52816 11.6284 8.57829 8.5783C11.6284 5.52817 15.5145 3.45101 19.7452 2.60948C23.9758 1.76795 28.361 2.19986 32.3462 3.85057C36.3314 5.50129 39.7376 8.29668 42.134 11.8833C44.5305 15.4698 45.8096 19.6865 45.8096 24L24 24L24 45.8096Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-[#101814] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">PNWoods</h2>
+</div>
+<div class="hidden md:flex items-center gap-9">
+<a class="text-[#101814] dark:text-gray-300 text-sm font-medium leading-normal" href="#">Home</a>
+<a class="text-[#101814] dark:text-gray-300 text-sm font-medium leading-normal" href="#">Products</a>
+<a class="text-[#101814] dark:text-gray-300 text-sm font-medium leading-normal" href="#">About Us</a>
+<a class="text-[#101814] dark:text-gray-300 text-sm font-medium leading-normal" href="#">Contact</a>
+</div>
+</div>
+<div class="flex flex-1 justify-end gap-2 md:gap-4">
+<label class="hidden md:flex flex-col min-w-40 !h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-[#5e8d75] flex border-none bg-[#f0f5f2] dark:bg-gray-700 items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#101814] dark:text-white focus:outline-0 focus:ring-0 border-none bg-[#f0f5f2] dark:bg-gray-700 focus:border-none h-full placeholder:text-[#5e8d75] dark:placeholder:text-gray-400 px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal" placeholder="Search" value=""/>
+</div>
+</label>
+<div class="flex gap-2">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-[#f0f5f2] dark:bg-gray-700 text-[#101814] dark:text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-[#f0f5f2] dark:bg-gray-700 text-[#101814] dark:text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<span class="material-symbols-outlined">shopping_cart</span>
+</button>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User profile avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBLuWMQLhxdJ_6g6_y2DWEYE8Ay2fLGn5SUQwiJnxp02uNeyTkYkIpL0icbJ4W5rwJzf5sqNdnLqZGy3WmsVh2LivBcQT3mVd8iTNWpstSwAl9WWy8_1HTtipn83yTwl15dC1nc3zPSWDEzulqT9eOhJAiUJNnj4lkt1-bXbcyQg_skgBJRKS1qpj1GxRUFP5OGfmmfN7l9PyTUSUAlDl6NrRg-Fam8zGt2AEG4JReBVV9pusZ58Xa8Tf-KCfh7q1bxGSz86B3D3zM");'></div>
+</div>
+</header>
+<main class="flex flex-col gap-8 py-8">
+<div class="flex flex-wrap justify-between gap-3 p-4">
+<p class="text-[#101814] dark:text-white text-4xl font-black leading-tight tracking-[-0.033em] min-w-72">Sản phẩm Yêu thích</p>
+</div>
+<div class="grid grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-6 p-4">
+<div class="flex flex-col gap-4 pb-3">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl" data-alt="Wooden Dining Chair" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBZ_YlpDneju1qqSdCsM00QK4iydKlK-85rZXOKwDzIl_35Ez_qTzjnGfaD039xBf5l3b6djXeoxlEtLkh1wOW0_vmxvc5N5uiuvpJ_7xMRexFx0WJzqb_ny4WFsA2m0s04wZJIyhnef42MJQSz4ZP4-_RJd53C3t-DrllQqYpo1XAyLOphHf8YLMyqW6-RX9G-6gmOTVgpLMlVh3mu1upikBaMrIIbYRtrEekG1vMHIOND8KyokFCAlqOUsZJHC4X7CedjmlBbY20");'></div>
+<div>
+<p class="text-[#101814] dark:text-white text-base font-medium leading-normal">Wooden Dining Chair</p>
+<p class="text-[#5e8d75] dark:text-gray-400 text-sm font-normal leading-normal">1.500.000₫</p>
+</div>
+<div class="flex flex-col gap-2">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] w-full">
+<span class="truncate">Thêm vào giỏ hàng</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#f0f5f2] dark:bg-gray-700 text-[#101814] dark:text-white text-sm font-bold leading-normal tracking-[0.015em] w-full">
+<span class="truncate">Xóa</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-4 pb-3">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl" data-alt="Oak Coffee Table" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCVtpj76QRuHSLSPNUW1QZIh8vjZqOOPrHP1ctegNGBCeIQAa-MDx-6FrjHCOuNBRewTcLsGworEpVzxHL_UBuPYUlwjIhUfWabOpIt10jHxIuJkMN8HGNfKaow2GWODvMVn8pnjBNmDtxsGY8GOI7GtA4_e8WybAVcpoct4hOKlJxqYUhlgxd7ZP5e95rdlGbcSMktgDlAlGDE-pXv-23MzRdwWqWCH7tvn6Wki-c6HsmEWf9Kn4qSTB4_JzSj4eTq0OsFo4cG-ew");'></div>
+<div>
+<p class="text-[#101814] dark:text-white text-base font-medium leading-normal">Oak Coffee Table</p>
+<p class="text-[#5e8d75] dark:text-gray-400 text-sm font-normal leading-normal">3.200.000₫</p>
+</div>
+<div class="flex flex-col gap-2">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] w-full">
+<span class="truncate">Thêm vào giỏ hàng</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#f0f5f2] dark:bg-gray-700 text-[#101814] dark:text-white text-sm font-bold leading-normal tracking-[0.015em] w-full">
+<span class="truncate">Xóa</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-4 pb-3">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl" data-alt="Pine Bookshelf" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDUeQG_hRaNhjarKYdVPDG2xqrdBPLjco5Xj5DArX_0K0ERyvuA_0cwyPzxMvCEdVfGI88iSsQXxmX4-thzWedFLUYbhpMLUDB_6m7Aol_Ox_Cm4fz-vooNQ4TkGNDy70i46UqN1oPouTQlZZPoCJCvi9-lxn2TQsFqhRLJeKMfb8vqlVKlPy-q9tS7--jYx_4kqG8hsj933lr_zwxOjQbVcKKbCY6FU-hJcj9ZAC-W-jlxTX1Ww6IoyjB_TcPXjNGwvzENsvpJuVw");'></div>
+<div>
+<p class="text-[#101814] dark:text-white text-base font-medium leading-normal">Pine Bookshelf</p>
+<p class="text-[#5e8d75] dark:text-gray-400 text-sm font-normal leading-normal">2.800.000₫</p>
+</div>
+<div class="flex flex-col gap-2">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] w-full">
+<span class="truncate">Thêm vào giỏ hàng</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#f0f5f2] dark:bg-gray-700 text-[#101814] dark:text-white text-sm font-bold leading-normal tracking-[0.015em] w-full">
+<span class="truncate">Xóa</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-4 pb-3">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl" data-alt="Teak Garden Bench" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBRdKibQ3i-z-R1WSocVXivsBqZ1tXfhP2oA6ZfKRdiflgYtd6muegVRzbQy7X099Sth8axrBlbzWSKNeegcLwSPKcQYGYMSTk4fIbrP_CUWl4vNNGogr_w9iBjweLC7SzRDW3eOFl-Z__ym8BodvQ8Ueze8rckJXFiU9xyHn2LoUFthdBSjcFrpj55nzE1KurN7ysKKrW8mMihEBw89bWqRSZ4-caZFq_bTtjkIFF9nZAZmO6VzgJVMrEdIFzThT-Yu0FURq_6dRw");'></div>
+<div>
+<p class="text-[#101814] dark:text-white text-base font-medium leading-normal">Teak Garden Bench</p>
+<p class="text-[#5e8d75] dark:text-gray-400 text-sm font-normal leading-normal">4.500.000₫</p>
+</div>
+<div class="flex flex-col gap-2">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] w-full">
+<span class="truncate">Thêm vào giỏ hàng</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#f0f5f2] dark:bg-gray-700 text-[#101814] dark:text-white text-sm font-bold leading-normal tracking-[0.015em] w-full">
+<span class="truncate">Xóa</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-4 pb-3">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl" data-alt="Walnut Sideboard" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD-pUEKOUrniz36iaHazLj7nS_oFSZuUChUoMsQfQanNdxImjfN9Zf_GepOQUFs4vfOTiUE2SMROoeviIwT69IzUAwkFgodqB5THesEBkGYNUW2l-xzfKSnV1poq7uJo3i4HfhEgOORxNG-xWnUagXlFRr1RhKBVyACnASKSqXVDKqsBkyg1SQX95iwrUYzoYL9TCABSj5OTvhaTAV78jtaDIqWcwRoHgffCoCyG-kn5dAHSXnQv8IoFjXfU1K7G9Z-8O4CYDXNfFE");'></div>
+<div>
+<p class="text-[#101814] dark:text-white text-base font-medium leading-normal">Walnut Sideboard</p>
+<p class="text-[#5e8d75] dark:text-gray-400 text-sm font-normal leading-normal">5.000.000₫</p>
+</div>
+<div class="flex flex-col gap-2">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] w-full">
+<span class="truncate">Thêm vào giỏ hàng</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#f0f5f2] dark:bg-gray-700 text-[#101814] dark:text-white text-sm font-bold leading-normal tracking-[0.015em] w-full">
+<span class="truncate">Xóa</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-4 pb-3">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl" data-alt="Maple Desk" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB1jOyuENAs_IYwk-zuH05c84Ku1IPryyRmaBc7OFocghTvzD0QL9zhgcQO9_adcV6paPk-5Wara-hVMsZDacaIKUxLuXlVpoVUa2L1p8lPiFYsnGPMydEjsNE6l791Z9QV8Tw_oMo4fktz0Yhj_GjCWukqPpsTk8wEdjn-WA857Mc1tX7ZuUeQyKWcklQpVpHh7M17qhV2wOcRCGiu-s-ABz-9OHES1_5NwfGBj7yRTS17J77ywkzQydmYFJBsOUs4cqIxlX-lLDM");'></div>
+<div>
+<p class="text-[#101814] dark:text-white text-base font-medium leading-normal">Maple Desk</p>
+<p class="text-[#5e8d75] dark:text-gray-400 text-sm font-normal leading-normal">4.200.000₫</p>
+</div>
+<div class="flex flex-col gap-2">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] w-full">
+<span class="truncate">Thêm vào giỏ hàng</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#f0f5f2] dark:bg-gray-700 text-[#101814] dark:text-white text-sm font-bold leading-normal tracking-[0.015em] w-full">
+<span class="truncate">Xóa</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</div>
+</div>
+</body></html>

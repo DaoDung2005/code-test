@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Trang tìm kiếm bài viết PNWoods</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#00a851",
+                        "background-light": "#f5f8f7",
+                        "background-dark": "#0f2319",
+                    },
+                    fontFamily: {
+                        "display": ["Work Sans"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-[#333333] dark:text-gray-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- TopNavBar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 dark:border-gray-700 px-4 md:px-10 py-3 bg-white dark:bg-background-dark/50 backdrop-blur-sm sticky top-0 z-50">
+<div class="flex items-center gap-4 text-primary">
+<div class="size-8">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><path d="M24 45.8096C19.6865 45.8096 15.4698 44.5305 11.8832 42.134C8.29667 39.7376 5.50128 36.3314 3.85056 32.3462C2.19985 28.361 1.76794 23.9758 2.60947 19.7452C3.451 15.5145 5.52816 11.6284 8.57829 8.5783C11.6284 5.52817 15.5145 3.45101 19.7452 2.60948C23.9758 1.76795 28.361 2.19986 32.3462 3.85057C36.3314 5.50129 39.7376 8.29668 42.134 11.8833C44.5305 15.4698 45.8096 19.6865 45.8096 24L24 24L24 45.8096Z"></path></svg>
+</div>
+<h2 class="text-[#333333] dark:text-gray-100 text-xl font-bold leading-tight tracking-[-0.015em]">PNWoods</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-center items-center gap-9 text-base font-medium">
+<a class="text-[#333333] dark:text-gray-200 hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-[#333333] dark:text-gray-200 hover:text-primary transition-colors" href="#">Shop</a>
+<a class="text-primary dark:text-primary font-bold hover:text-primary transition-colors" href="#">Blog</a>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 w-10 bg-background-light dark:bg-background-dark text-[#333333] dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined">person</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 w-10 bg-background-light dark:bg-background-dark text-[#333333] dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined">shopping_bag</span>
+</button>
+</div>
+</header>
+<main class="w-full max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-16">
+<!-- PageHeading -->
+<div class="flex flex-wrap justify-between gap-3 p-4 text-center">
+<div class="flex w-full flex-col gap-3">
+<p class="text-[#333333] dark:text-gray-100 text-4xl md:text-5xl font-black leading-tight tracking-[-0.033em]">Tìm kiếm bài viết</p>
+<p class="text-gray-500 dark:text-gray-400 text-lg font-normal leading-normal">Khám phá những bài viết mới nhất từ PNWoods</p>
+</div>
+</div>
+<!-- SearchBar -->
+<div class="px-4 py-6">
+<label class="flex flex-col min-w-40 h-14 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full shadow-sm">
+<div class="text-gray-500 dark:text-gray-400 flex bg-white dark:bg-gray-800 items-center justify-center pl-4 rounded-l-xl border-r-0">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-xl text-[#333333] dark:text-gray-200 focus:outline-0 focus:ring-2 focus:ring-primary/50 border-none bg-white dark:bg-gray-800 h-full placeholder:text-gray-400 dark:placeholder:text-gray-500 px-4 pl-2 text-base font-normal leading-normal" placeholder="Nhập từ khoá bạn muốn tìm..." value="nội thất gỗ"/>
+</div>
+</label>
+</div>
+<!-- Chips & MetaText container -->
+<div class="flex flex-col sm:flex-row justify-between items-start sm:items-center px-4 py-3 gap-4">
+<!-- Chips -->
+<div class="flex gap-3 overflow-x-auto pb-2">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-white dark:bg-gray-800/50 pl-4 pr-3 text-[#333333] dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors shadow-sm">
+<p class="text-sm font-medium leading-normal">Sắp xếp: Mới nhất</p>
+<span class="material-symbols-outlined text-base">expand_more</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-white dark:bg-gray-800/50 pl-4 pr-3 text-[#333333] dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors shadow-sm">
+<p class="text-sm font-medium leading-normal">Chủ đề</p>
+<span class="material-symbols-outlined text-base">expand_more</span>
+</button>
+</div>
+<!-- MetaText -->
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal shrink-0">Hiển thị 5 kết quả</p>
+</div>
+<!-- Article Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 p-4">
+<!-- Article Card 1 -->
+<article class="flex flex-col group bg-white dark:bg-gray-800/50 rounded-xl shadow-md hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+<a class="block" href="#">
+<img class="w-full h-48 object-cover" data-alt="A modern living room with stylish wooden furniture and minimalist decor." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCi38i3Kwo8SEiOPfPX4o4WE7uHr_ROpGMn-0STAEU6od9LZJsforjqnvwmY_H8G96t-YkOYXp9M1lu_kd714jP_2WyMpzo92YGcs8Y79ziysHzg8Q5M6DpCnsqptOQ_50Rb7rBV-1RTPMdXI89cXuEZSCDrxmdD8x2Cx1VYzx3G0RO46Gw1v7zZxVVp7mqkEHACHSCiPNKQ8QZt_OWfJmIMNqqs-n-1EDEQI-5cnL_lueaDCdaoRsF5bRBvWl1S43SU5Lox-ymJOc"/>
+</a>
+<div class="p-6 flex flex-col flex-grow">
+<p class="text-sm text-primary font-semibold mb-2">Thiết kế nội thất</p>
+<h3 class="text-xl font-bold text-[#333333] dark:text-gray-100 mb-3 group-hover:text-primary transition-colors">
+<a href="#">Xu Hướng Nội Thất Gỗ Tự Nhiên Cho Năm Nay</a>
+</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed flex-grow">Khám phá các xu hướng thiết kế nội thất gỗ tự nhiên đang thịnh hành, mang lại vẻ đẹp ấm cúng và sang trọng...</p>
+<div class="mt-4 pt-4 border-t border-gray-200 dark:border-gray-700 text-xs text-gray-400 dark:text-gray-500 flex justify-between items-center">
+<span>Bởi John Doe</span>
+<span>15 Tháng 6, 2024</span>
+</div>
+</div>
+</article>
+<!-- Article Card 2 -->
+<article class="flex flex-col group bg-white dark:bg-gray-800/50 rounded-xl shadow-md hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+<a class="block" href="#">
+<img class="w-full h-48 object-cover" data-alt="A detailed shot of handcrafted wooden joinery on a piece of furniture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqGNKOscx2fGZ8C_M1PuYePDhkKe8SZpTMCNkSw0zBDT1YXBF-r9o1ZejAdr3eJSjlkPkogfzqvPEyppegy6urDAsDmsdlLMi_j0XTqiqhNTLyhyTZCjCBR8_pdfzK9E8iSWwCWSUfEJ61L3evQIj7dtMqKItHhlUj-jkvfpFvn49bpy9nLxbEAi9HDvBW84BE3ucQeXoXCwkwTgsZL3RxKGWctG9gobY8WDmq0cQNRy_0M6h2wYkQceQxgbGTvZmUZ3f41Dv9CNY"/>
+</a>
+<div class="p-6 flex flex-col flex-grow">
+<p class="text-sm text-primary font-semibold mb-2">Bảo quản gỗ</p>
+<h3 class="text-xl font-bold text-[#333333] dark:text-gray-100 mb-3 group-hover:text-primary transition-colors">
+<a href="#">5 Mẹo Bảo Quản Đồ Gỗ Luôn Như Mới</a>
+</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed flex-grow">Đồ nội thất gỗ là một khoản đầu tư lớn. Hãy tìm hiểu các mẹo đơn giản để giữ cho chúng luôn bền đẹp theo thời gian.</p>
+<div class="mt-4 pt-4 border-t border-gray-200 dark:border-gray-700 text-xs text-gray-400 dark:text-gray-500 flex justify-between items-center">
+<span>Bởi Jane Smith</span>
+<span>10 Tháng 6, 2024</span>
+</div>
+</div>
+</article>
+<!-- Article Card 3 -->
+<article class="flex flex-col group bg-white dark:bg-gray-800/50 rounded-xl shadow-md hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+<a class="block" href="#">
+<img class="w-full h-48 object-cover" data-alt="A cozy dining area with a large wooden table and matching chairs." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3n34lPp58y4i3WeIaN6dx7hedQNVUFzpDYFC-GfvK1dzj5pjccSpyUaZIqmwOu5cpb-UHTVH6go74rtXfV9iAwsmgTMx_-m4MQCnIf6DorlI2_OhDZ9jWpDvAWavH2qcAGxzSk0Klfu-o64x_T9CtZMZqsHZ7WeaerIauIH_sMg3ZjzpMijI6wxTAyFnjH6DP1Gz8YU_8U421U9augwQlZo33pacfHEM1Lr_N1v-_Pks09ujnulkhZJOxkYSo0iKvKA0O3B-5qOE"/>
+</a>
+<div class="p-6 flex flex-col flex-grow">
+<p class="text-sm text-primary font-semibold mb-2">Không gian sống</p>
+<h3 class="text-xl font-bold text-[#333333] dark:text-gray-100 mb-3 group-hover:text-primary transition-colors">
+<a href="#">Cách Chọn Bàn Ăn Gỗ Phù Hợp Cho Gia Đình</a>
+</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed flex-grow">Bàn ăn là trung tâm của mọi gia đình. Chúng tôi sẽ hướng dẫn bạn cách chọn chiếc bàn ăn gỗ hoàn hảo cho không gian của mình.</p>
+<div class="mt-4 pt-4 border-t border-gray-200 dark:border-gray-700 text-xs text-gray-400 dark:text-gray-500 flex justify-between items-center">
+<span>Bởi Alex Johnson</span>
+<span>05 Tháng 6, 2024</span>
+</div>
+</div>
+</article>
+<!-- Article Card 4 -->
+<article class="flex flex-col group bg-white dark:bg-gray-800/50 rounded-xl shadow-md hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+<a class="block" href="#">
+<img class="w-full h-48 object-cover" data-alt="A bright bedroom with a wooden bed frame and natural light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuANMTf95W4I2aQM9GgQb4yrX2ofBCvVjNZ4l6cjjQBg3tiU_JU_fJgYpf9g9ZVjfC853l-am6z7jyyOees3saeIfVbEM_egiCV-bjXr5xe0POsAAKdIvqv2OnGx7C5ES34q7MmNAHJ5HsgX9ZRNhu1xFPNygk9BceJlsgfFKXTSnyy_k8WwjemGZLx30wwmJtOksZqLjwrno40JjyFxkhNtMCsYuragZ1hssQBVz20EVbCLpAUKmkkxskDGeeQPg4G0_GMXRn4vvpU"/>
+</a>
+<div class="p-6 flex flex-col flex-grow">
+<p class="text-sm text-primary font-semibold mb-2">Phòng ngủ</p>
+<h3 class="text-xl font-bold text-[#333333] dark:text-gray-100 mb-3 group-hover:text-primary transition-colors">
+<a href="#">Tạo Không Gian Thư Giãn Với Nội Thất Gỗ</a>
+</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed flex-grow">Biến phòng ngủ của bạn thành một ốc đảo yên bình với các món đồ nội thất gỗ ấm áp và gần gũi với thiên nhiên.</p>
+<div class="mt-4 pt-4 border-t border-gray-200 dark:border-gray-700 text-xs text-gray-400 dark:text-gray-500 flex justify-between items-center">
+<span>Bởi Emily White</span>
+<span>01 Tháng 6, 2024</span>
+</div>
+</div>
+</article>
+<!-- Article Card 5 -->
+<article class="flex flex-col group bg-white dark:bg-gray-800/50 rounded-xl shadow-md hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+<a class="block" href="#">
+<img class="w-full h-48 object-cover" data-alt="An office space with a minimalist wooden desk and chair setup." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCk_WniwTO7hZ81QxQF0uykEfqIkd0h6QL-HJt6v7LMnoaujvhdHE4K6tL6npDFzLbu-7mStSt0W1AgZUMcxC9gK-3MTZFZ4BEDVKvrWxTo07WA5u1xqWGi3qpiUWvpbWDPtvXt8G3nveBdRl7sD3fMtEK485zxlsPFHvpJxXobfyHNGY41QFIevMF-ygFHSSb5oFVcOYVtuhdXnj2_4eml1oViF1secZzamHRWjye1VcwIMuFlqRuD1FMwsFKclEU_e_PyygRRQPE"/>
+</a>
+<div class="p-6 flex flex-col flex-grow">
+<p class="text-sm text-primary font-semibold mb-2">Góc làm việc</p>
+<h3 class="text-xl font-bold text-[#333333] dark:text-gray-100 mb-3 group-hover:text-primary transition-colors">
+<a href="#">Nâng Cấp Góc Làm Việc Với Phụ Kiện Gỗ</a>
+</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed flex-grow">Những món phụ kiện nhỏ bằng gỗ có thể tạo ra sự khác biệt lớn, giúp không gian làm việc của bạn thêm cảm hứng.</p>
+<div class="mt-4 pt-4 border-t border-gray-200 dark:border-gray-700 text-xs text-gray-400 dark:text-gray-500 flex justify-between items-center">
+<span>Bởi Michael Brown</span>
+<span>28 Tháng 5, 2024</span>
+</div>
+</div>
+</article>
+</div>
+<!-- No Results State (Example, hidden by default) -->
+<!-- <div class="hidden text-center p-16 border-2 border-dashed border-gray-300 dark:border-gray-700 rounded-xl mt-8">
+                    <span class="material-symbols-outlined text-6xl text-gray-400 dark:text-gray-600 mx-auto">search_off</span>
+                    <h3 class="mt-4 text-xl font-bold text-[#333333] dark:text-gray-100">Không tìm thấy kết quả nào</h3>
+                    <p class="mt-2 text-base text-gray-500 dark:text-gray-400">Vui lòng thử một từ khoá khác hoặc quay lại trang blog chính.</p>
+                    <button class="mt-6 inline-flex items-center justify-center rounded-lg h-11 px-6 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+                        Quay lại Blog
+                    </button>
+                </div> -->
+<!-- Pagination -->
+<nav aria-label="Pagination" class="flex items-center justify-center p-4 mt-12">
+<a class="inline-flex items-center justify-center rounded-lg h-10 w-10 text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors" href="#">
+<span class="material-symbols-outlined">chevron_left</span>
+</a>
+<a aria-current="page" class="inline-flex items-center justify-center rounded-lg h-10 w-10 text-white bg-primary font-bold mx-1" href="#">1</a>
+<a class="inline-flex items-center justify-center rounded-lg h-10 w-10 text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors mx-1" href="#">2</a>
+<a class="inline-flex items-center justify-center rounded-lg h-10 w-10 text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors mx-1" href="#">3</a>
+<span class="inline-flex items-center justify-center h-10 w-10 text-gray-500 dark:text-gray-400 mx-1">...</span>
+<a class="inline-flex items-center justify-center rounded-lg h-10 w-10 text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors mx-1" href="#">8</a>
+<a class="inline-flex items-center justify-center rounded-lg h-10 w-10 text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors" href="#">
+<span class="material-symbols-outlined">chevron_right</span>
+</a>
+</nav>
+</main>
+</div>
+</div>
+</body></html>
